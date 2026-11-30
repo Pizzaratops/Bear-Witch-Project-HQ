@@ -2745,6 +2745,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.614
     },
     {
+      "nameKey": "jeffgraham",
+      "name": "Jeff Graham",
+      "college": "California State - Long Beach",
+      "draftYear": 1991,
+      "draftRound": 2,
+      "draftPick": 46,
+      "heightIn": 77,
+      "weightLb": 220,
+      "ras": null,
+      "draftCapitalScore": 0.603
+    },
+    {
       "nameKey": "kentgraham",
       "name": "Kent Graham",
       "college": "Ohio State; Notre Dame",
@@ -5483,6 +5495,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 212,
       "ras": null,
       "draftCapitalScore": 0.806
+    },
+    {
+      "nameKey": "jimmiller",
+      "name": "Jim Miller",
+      "college": "Michigan State",
+      "draftYear": 1994,
+      "draftRound": 6,
+      "draftPick": 178,
+      "heightIn": 74,
+      "weightLb": 225,
+      "ras": null,
+      "draftCapitalScore": 0.614
     },
     {
       "nameKey": "markmiller",
@@ -11296,6 +11320,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "agility": 8.83,
         "strength": 5.98
       },
+      "draftCapitalScore": 0.149
+    },
+    {
+      "nameKey": "bobburns",
+      "name": "Bob Burns",
+      "college": "Georgia",
+      "draftYear": 1974,
+      "draftRound": 9,
+      "draftPick": 214,
+      "heightIn": 75,
+      "weightLb": 212,
+      "ras": null,
       "draftCapitalScore": 0.149
     },
     {
@@ -24643,6 +24679,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.246
     },
     {
+      "nameKey": "tonysmith",
+      "name": "Tony Smith",
+      "college": "Southern Mississippi",
+      "draftYear": 1992,
+      "draftRound": 1,
+      "draftPick": 19,
+      "heightIn": 73,
+      "weightLb": 215,
+      "ras": null,
+      "draftCapitalScore": 0.523
+    },
+    {
       "nameKey": "bennysnell",
       "name": "Benny Snell",
       "college": "Kentucky",
@@ -26277,6 +26325,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 223,
       "ras": null,
       "draftCapitalScore": 0.165
+    },
+    {
+      "nameKey": "joewashington",
+      "name": "Joe Washington",
+      "college": "Oklahoma",
+      "draftYear": 1976,
+      "draftRound": 1,
+      "draftPick": 4,
+      "heightIn": 70,
+      "weightLb": 179,
+      "ras": null,
+      "draftCapitalScore": 0.703
     },
     {
       "nameKey": "leonwashington",
@@ -39229,6 +39289,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.25
     },
     {
+      "nameKey": "davidjones",
+      "name": "David Jones",
+      "college": "Delaware State",
+      "draftYear": 1991,
+      "draftRound": 7,
+      "draftPick": 177,
+      "heightIn": 74,
+      "weightLb": 217,
+      "ras": null,
+      "draftCapitalScore": 0.261
+    },
+    {
       "nameKey": "erniejones",
       "name": "Ernie Jones",
       "college": "Indiana",
@@ -42577,18 +42649,6 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.593
     },
     {
-      "nameKey": "michaelmoore",
-      "name": "Michael Moore",
-      "college": "Georgia",
-      "draftYear": 2000,
-      "draftRound": 4,
-      "draftPick": 129,
-      "heightIn": 74,
-      "weightLb": 210,
-      "ras": null,
-      "draftCapitalScore": 0.298
-    },
-    {
       "nameKey": "natmoore",
       "name": "Nat Moore",
       "college": "Florida; Miami-Dade CC North FL",
@@ -44477,6 +44537,26 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.261
     },
     {
+      "nameKey": "kadenprather",
+      "name": "Kaden Prather",
+      "college": "NA",
+      "draftYear": 2025,
+      "draftRound": 7,
+      "draftPick": 240,
+      "heightIn": null,
+      "weightLb": 210,
+      "ras": {
+        "overall": 4.85,
+        "measuredCount": 5,
+        "size": 7.16,
+        "speed": 6.84,
+        "explosion": 0.57,
+        "agility": null,
+        "strength": null
+      },
+      "draftCapitalScore": 0.25
+    },
+    {
       "nameKey": "roellpreston",
       "name": "Roell Preston",
       "college": "Mississippi; Northwest Mississippi CC",
@@ -46047,6 +46127,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 179,
       "ras": null,
       "draftCapitalScore": 0.25
+    },
+    {
+      "nameKey": "billschroeder",
+      "name": "Bill Schroeder",
+      "college": "Wisconsin La Crosse",
+      "draftYear": 1994,
+      "draftRound": 6,
+      "draftPick": 181,
+      "heightIn": 75,
+      "weightLb": 200,
+      "ras": null,
+      "draftCapitalScore": 0.261
     },
     {
       "nameKey": "anthonyschwartz",
@@ -53513,6 +53605,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "strength": 7.82
       },
       "draftCapitalScore": 0.511
+    },
+    {
+      "nameKey": "johndavis",
+      "name": "John Davis",
+      "college": "Emporia State University; Cisco Junior College",
+      "draftYear": 1994,
+      "draftRound": 5,
+      "draftPick": 2,
+      "heightIn": 76,
+      "weightLb": 264,
+      "ras": null,
+      "draftCapitalScore": 0.666
     },
     {
       "nameKey": "kellendavis",
