@@ -24,7 +24,7 @@
 
 const COLLEGE_SCOUTING = {
   "meta": {
-    "lastSync": "2026-11-30T20:55:11.707Z",
+    "lastSync": "2026-11-30T21:46:00.674Z",
     "currentSeason": 2026,
     "years": [
       2013,
