@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2026-11-30T20:56:46.258Z
+//  Zuletzt synchronisiert: 2026-12-01T08:52:37.675Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -4585,12 +4585,12 @@ const NFL_STANDINGS = {
         "abbr": "CAR",
         "conference": "NFC",
         "division": "South",
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 0,
-        "winPct": 0.5,
-        "pf": 254,
-        "pa": 269
+        "winPct": 0.5454545454545454,
+        "pf": 292,
+        "pa": 289
       },
       {
         "name": "New Orleans Saints",
@@ -4610,11 +4610,11 @@ const NFL_STANDINGS = {
         "conference": "NFC",
         "division": "South",
         "wins": 3,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "winPct": 0.3,
-        "pf": 223,
-        "pa": 209
+        "winPct": 0.2727272727272727,
+        "pf": 243,
+        "pa": 247
       },
       {
         "name": "Arizona Cardinals",
@@ -7177,7 +7177,7 @@ const NFL_OFFDEF = {
         "abbr": "NE",
         "off": 0.04502694802935493,
         "def": 0.03440024776950352,
-        "offRank": 9,
+        "offRank": 10,
         "defRank": 21
       },
       {
@@ -7219,7 +7219,7 @@ const NFL_OFFDEF = {
         "abbr": "HOU",
         "off": 0.03973306961839628,
         "def": -0.01403398999246411,
-        "offRank": 11,
+        "offRank": 12,
         "defRank": 11
       },
       {
@@ -7255,7 +7255,7 @@ const NFL_OFFDEF = {
         "off": 0.11782403211039602,
         "def": -0.07804492341264505,
         "offRank": 6,
-        "defRank": 4
+        "defRank": 3
       },
       {
         "abbr": "LV",
@@ -7303,7 +7303,7 @@ const NFL_OFFDEF = {
         "abbr": "CHI",
         "off": 0.04355743957981095,
         "def": -0.012413083898982002,
-        "offRank": 10,
+        "offRank": 11,
         "defRank": 12
       },
       {
@@ -7325,20 +7325,20 @@ const NFL_OFFDEF = {
         "off": -0.07674771362492705,
         "def": -0.07616519979545644,
         "offRank": 28,
-        "defRank": 6
+        "defRank": 5
       },
       {
         "abbr": "ATL",
         "off": -0.06765173859320985,
         "def": 0.03360337536135484,
-        "offRank": 26,
+        "offRank": 27,
         "defRank": 19
       },
       {
         "abbr": "CAR",
-        "off": 0.02363529979111631,
-        "def": 0.03066632703192515,
-        "offRank": 12,
+        "off": 0.04585521992443381,
+        "def": 0.03127956355222655,
+        "offRank": 9,
         "defRank": 18
       },
       {
@@ -7350,16 +7350,16 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "TB",
-        "off": -0.06984341916697945,
-        "def": -0.08605430104795062,
-        "offRank": 27,
-        "defRank": 3
+        "off": -0.05957801799217906,
+        "def": -0.051652911453248136,
+        "offRank": 25,
+        "defRank": 6
       },
       {
         "abbr": "ARI",
         "off": -0.06669014634665632,
         "def": 0.09441723455718445,
-        "offRank": 25,
+        "offRank": 26,
         "defRank": 29
       },
       {
@@ -7381,7 +7381,7 @@ const NFL_OFFDEF = {
         "off": -0.025022393032401943,
         "def": -0.0763024025636653,
         "offRank": 19,
-        "defRank": 5
+        "defRank": 4
       }
     ]
   }
