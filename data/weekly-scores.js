@@ -3,7 +3,7 @@
 // ============================================================
 //  AUTO-GENERIERT von scripts/sync-espn-weekly-scores.js über die
 //  GitHub Action ".github/workflows/sync-espn-weekly-scores.yml".
-//  Zuletzt synchronisiert: 2026-11-30T20:58:58.140Z
+//  Zuletzt synchronisiert: 2026-12-01T08:50:42.243Z
 //
 //  teamId hier ist bereits unsere eigene Team-ID aus data/teams.js
 //  (uebersetzt beim Sync per Namensabgleich, wie in
@@ -824,6 +824,80 @@ const WEEKLY_SCORES = {
     "points": 121,
     "opponentId": "angry-ducks",
     "opponentPoints": 118.1
+   }
+  ],
+  "12": [
+   {
+    "teamId": "lion-cereals",
+    "points": 155.3,
+    "opponentId": "beastmode",
+    "opponentPoints": 121.44
+   },
+   {
+    "teamId": "beastmode",
+    "points": 121.44,
+    "opponentId": "lion-cereals",
+    "opponentPoints": 155.3
+   },
+   {
+    "teamId": "charged-up",
+    "points": 123.2,
+    "opponentId": "vice-city-crackheads",
+    "opponentPoints": 103.02
+   },
+   {
+    "teamId": "vice-city-crackheads",
+    "points": 103.02,
+    "opponentId": "charged-up",
+    "opponentPoints": 123.2
+   },
+   {
+    "teamId": "fred-bulls",
+    "points": 72.3,
+    "opponentId": "burrowhead-dancers",
+    "opponentPoints": 136.04
+   },
+   {
+    "teamId": "burrowhead-dancers",
+    "points": 136.04,
+    "opponentId": "fred-bulls",
+    "opponentPoints": 72.3
+   },
+   {
+    "teamId": "london-nopunts",
+    "points": 90.52,
+    "opponentId": "team-beermode",
+    "opponentPoints": 147.86
+   },
+   {
+    "teamId": "team-beermode",
+    "points": 147.86,
+    "opponentId": "london-nopunts",
+    "opponentPoints": 90.52
+   },
+   {
+    "teamId": "running-bisons",
+    "points": 109.74,
+    "opponentId": "bear-witch-project",
+    "opponentPoints": 78.26
+   },
+   {
+    "teamId": "bear-witch-project",
+    "points": 78.26,
+    "opponentId": "running-bisons",
+    "opponentPoints": 109.74
+   },
+   {
+    "teamId": "angry-ducks",
+    "points": 174.82,
+    "opponentId": "the-lamartrix",
+    "opponentPoints": 112.64
+   },
+   {
+    "teamId": "the-lamartrix",
+    "points": 112.64,
+    "opponentId": "angry-ducks",
+    "opponentPoints": 174.82
    }
   ]
  }
