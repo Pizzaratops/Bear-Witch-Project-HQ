@@ -4,7 +4,7 @@
 //  AUTO-GENERIERT von scripts/sync-fantasy-position-score.js über die
 //  GitHub Action ".github/workflows/sync-fantasy-position-score.yml".
 //  Nicht von Hand editieren.
-//  Zuletzt synchronisiert: 2026-11-30T21:18:03.811Z
+//  Zuletzt synchronisiert: 2026-12-01T08:56:48.221Z
 //
 //  6 Kategorien: Points Scored, Points Allowed, Points by QB/RB/WR/TE
 //  (FLEX zaehlt nach echter Spieler-Position, K/DST fliessen in keine
@@ -5268,6 +5268,480 @@ const FANTASY_POWER_SCORE = {
             "rbPts": 2,
             "wrPts": 12,
             "tePts": 6
+          }
+        }
+      ]
+    },
+    "12": {
+      "cumulative": [
+        {
+          "teamId": "bear-witch-project",
+          "values": {
+            "pointsFor": 99.84,
+            "pointsAgainst": 113.09,
+            "qbPts": 15.57,
+            "rbPts": 22.23,
+            "wrPts": 40.81,
+            "tePts": 7.32
+          },
+          "ranks": {
+            "pointsFor": 10,
+            "pointsAgainst": 5,
+            "qbPts": 8,
+            "rbPts": 12,
+            "wrPts": 5,
+            "tePts": 10
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "burrowhead-dancers",
+          "values": {
+            "pointsFor": 95.77,
+            "pointsAgainst": 101.53,
+            "qbPts": 15.89,
+            "rbPts": 27.53,
+            "wrPts": 33.41,
+            "tePts": 7.18
+          },
+          "ranks": {
+            "pointsFor": 12,
+            "pointsAgainst": 1,
+            "qbPts": 7,
+            "rbPts": 10,
+            "wrPts": 9,
+            "tePts": 11
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "fred-bulls",
+          "values": {
+            "pointsFor": 107.26,
+            "pointsAgainst": 104.04,
+            "qbPts": 17.89,
+            "rbPts": 28.29,
+            "wrPts": 35.05,
+            "tePts": 13.19
+          },
+          "ranks": {
+            "pointsFor": 8,
+            "pointsAgainst": 2,
+            "qbPts": 6,
+            "rbPts": 8,
+            "wrPts": 6,
+            "tePts": 4
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "lion-cereals",
+          "values": {
+            "pointsFor": 104.32,
+            "pointsAgainst": 117.3,
+            "qbPts": 15.46,
+            "rbPts": 28.17,
+            "wrPts": 27.32,
+            "tePts": 16.21
+          },
+          "ranks": {
+            "pointsFor": 9,
+            "pointsAgainst": 9,
+            "qbPts": 9,
+            "rbPts": 9,
+            "wrPts": 10,
+            "tePts": 2
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "vice-city-crackheads",
+          "values": {
+            "pointsFor": 117.76,
+            "pointsAgainst": 117.05,
+            "qbPts": 20.03,
+            "rbPts": 32.53,
+            "wrPts": 33.87,
+            "tePts": 14.17
+          },
+          "ranks": {
+            "pointsFor": 4,
+            "pointsAgainst": 8,
+            "qbPts": 3,
+            "rbPts": 6,
+            "wrPts": 8,
+            "tePts": 3
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "beastmode",
+          "values": {
+            "pointsFor": 141.37,
+            "pointsAgainst": 119.1,
+            "qbPts": 20.98,
+            "rbPts": 39.42,
+            "wrPts": 45.23,
+            "tePts": 17.98
+          },
+          "ranks": {
+            "pointsFor": 1,
+            "pointsAgainst": 10,
+            "qbPts": 2,
+            "rbPts": 3,
+            "wrPts": 3,
+            "tePts": 1
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "angry-ducks",
+          "values": {
+            "pointsFor": 125.84,
+            "pointsAgainst": 110.35,
+            "qbPts": 18,
+            "rbPts": 33.93,
+            "wrPts": 49.05,
+            "tePts": 10.45
+          },
+          "ranks": {
+            "pointsFor": 3,
+            "pointsAgainst": 4,
+            "qbPts": 5,
+            "rbPts": 5,
+            "wrPts": 2,
+            "tePts": 6
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "team-beermode",
+          "values": {
+            "pointsFor": 126.49,
+            "pointsAgainst": 120.58,
+            "qbPts": 14.82,
+            "rbPts": 50.99,
+            "wrPts": 34.29,
+            "tePts": 8.14
+          },
+          "ranks": {
+            "pointsFor": 2,
+            "pointsAgainst": 11,
+            "qbPts": 10,
+            "rbPts": 2,
+            "wrPts": 7,
+            "tePts": 9
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "running-bisons",
+          "values": {
+            "pointsFor": 116.79,
+            "pointsAgainst": 109.36,
+            "qbPts": 22.89,
+            "rbPts": 53.34,
+            "wrPts": 17,
+            "tePts": 11.23
+          },
+          "ranks": {
+            "pointsFor": 5,
+            "pointsAgainst": 3,
+            "qbPts": 1,
+            "rbPts": 1,
+            "wrPts": 12,
+            "tePts": 5
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "the-lamartrix",
+          "values": {
+            "pointsFor": 114.47,
+            "pointsAgainst": 113.71,
+            "qbPts": 14.25,
+            "rbPts": 29.16,
+            "wrPts": 54.91,
+            "tePts": 5.57
+          },
+          "ranks": {
+            "pointsFor": 6,
+            "pointsAgainst": 6,
+            "qbPts": 11,
+            "rbPts": 7,
+            "wrPts": 1,
+            "tePts": 12
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "charged-up",
+          "values": {
+            "pointsFor": 112.52,
+            "pointsAgainst": 114.54,
+            "qbPts": 18.49,
+            "rbPts": 24.06,
+            "wrPts": 43.32,
+            "tePts": 10.33
+          },
+          "ranks": {
+            "pointsFor": 7,
+            "pointsAgainst": 7,
+            "qbPts": 4,
+            "rbPts": 11,
+            "wrPts": 4,
+            "tePts": 7
+          },
+          "gamesPlayed": 12
+        },
+        {
+          "teamId": "london-nopunts",
+          "values": {
+            "pointsFor": 99.7,
+            "pointsAgainst": 121.48,
+            "qbPts": 13.58,
+            "rbPts": 38.6,
+            "wrPts": 21.87,
+            "tePts": 9.65
+          },
+          "ranks": {
+            "pointsFor": 11,
+            "pointsAgainst": 12,
+            "qbPts": 12,
+            "rbPts": 4,
+            "wrPts": 11,
+            "tePts": 8
+          },
+          "gamesPlayed": 12
+        }
+      ],
+      "weekly": [
+        {
+          "teamId": "bear-witch-project",
+          "values": {
+            "pointsFor": 78.26,
+            "pointsAgainst": 109.74,
+            "qbPts": 11.96,
+            "rbPts": 37.5,
+            "wrPts": 29.3,
+            "tePts": -0.5
+          },
+          "ranks": {
+            "pointsFor": 11,
+            "pointsAgainst": 5,
+            "qbPts": 8,
+            "rbPts": 7,
+            "wrPts": 6,
+            "tePts": 12
+          }
+        },
+        {
+          "teamId": "burrowhead-dancers",
+          "values": {
+            "pointsFor": 136.04,
+            "pointsAgainst": 72.3,
+            "qbPts": 24.54,
+            "rbPts": 22.8,
+            "wrPts": 70.6,
+            "tePts": 2.1
+          },
+          "ranks": {
+            "pointsFor": 4,
+            "pointsAgainst": 1,
+            "qbPts": 2,
+            "rbPts": 10,
+            "wrPts": 1,
+            "tePts": 10
+          }
+        },
+        {
+          "teamId": "fred-bulls",
+          "values": {
+            "pointsFor": 72.3,
+            "pointsAgainst": 136.04,
+            "qbPts": 7.1,
+            "rbPts": 7.1,
+            "wrPts": 28,
+            "tePts": 11.1
+          },
+          "ranks": {
+            "pointsFor": 12,
+            "pointsAgainst": 9,
+            "qbPts": 10,
+            "rbPts": 12,
+            "wrPts": 7,
+            "tePts": 6
+          }
+        },
+        {
+          "teamId": "lion-cereals",
+          "values": {
+            "pointsFor": 155.3,
+            "pointsAgainst": 121.44,
+            "qbPts": 17.4,
+            "rbPts": 99.7,
+            "wrPts": 27.1,
+            "tePts": 1.1
+          },
+          "ranks": {
+            "pointsFor": 2,
+            "pointsAgainst": 7,
+            "qbPts": 4,
+            "rbPts": 1,
+            "wrPts": 9,
+            "tePts": 11
+          }
+        },
+        {
+          "teamId": "vice-city-crackheads",
+          "values": {
+            "pointsFor": 103.02,
+            "pointsAgainst": 123.2,
+            "qbPts": 16.42,
+            "rbPts": 11.9,
+            "wrPts": 36.2,
+            "tePts": 13.5
+          },
+          "ranks": {
+            "pointsFor": 9,
+            "pointsAgainst": 8,
+            "qbPts": 5,
+            "rbPts": 11,
+            "wrPts": 5,
+            "tePts": 4
+          }
+        },
+        {
+          "teamId": "beastmode",
+          "values": {
+            "pointsFor": 121.44,
+            "pointsAgainst": 155.3,
+            "qbPts": 3.54,
+            "rbPts": 45.8,
+            "wrPts": 19.6,
+            "tePts": 29.5
+          },
+          "ranks": {
+            "pointsFor": 6,
+            "pointsAgainst": 11,
+            "qbPts": 11,
+            "rbPts": 5,
+            "wrPts": 10,
+            "tePts": 1
+          }
+        },
+        {
+          "teamId": "angry-ducks",
+          "values": {
+            "pointsFor": 174.82,
+            "pointsAgainst": 112.64,
+            "qbPts": 12.62,
+            "rbPts": 63.9,
+            "wrPts": 46,
+            "tePts": 18.3
+          },
+          "ranks": {
+            "pointsFor": 1,
+            "pointsAgainst": 6,
+            "qbPts": 7,
+            "rbPts": 3,
+            "wrPts": 3,
+            "tePts": 2
+          }
+        },
+        {
+          "teamId": "team-beermode",
+          "values": {
+            "pointsFor": 147.86,
+            "pointsAgainst": 90.52,
+            "qbPts": 1.46,
+            "rbPts": 75.1,
+            "wrPts": 40.3,
+            "tePts": 4
+          },
+          "ranks": {
+            "pointsFor": 3,
+            "pointsAgainst": 3,
+            "qbPts": 12,
+            "rbPts": 2,
+            "wrPts": 4,
+            "tePts": 8
+          }
+        },
+        {
+          "teamId": "running-bisons",
+          "values": {
+            "pointsFor": 109.74,
+            "pointsAgainst": 78.26,
+            "qbPts": 19.14,
+            "rbPts": 54.4,
+            "wrPts": 5.8,
+            "tePts": 14.4
+          },
+          "ranks": {
+            "pointsFor": 8,
+            "pointsAgainst": 2,
+            "qbPts": 3,
+            "rbPts": 4,
+            "wrPts": 12,
+            "tePts": 3
+          }
+        },
+        {
+          "teamId": "the-lamartrix",
+          "values": {
+            "pointsFor": 112.64,
+            "pointsAgainst": 174.82,
+            "qbPts": 9.24,
+            "rbPts": 45.2,
+            "wrPts": 58.9,
+            "tePts": 3.3
+          },
+          "ranks": {
+            "pointsFor": 7,
+            "pointsAgainst": 12,
+            "qbPts": 9,
+            "rbPts": 6,
+            "wrPts": 2,
+            "tePts": 9
+          }
+        },
+        {
+          "teamId": "charged-up",
+          "values": {
+            "pointsFor": 123.2,
+            "pointsAgainst": 103.02,
+            "qbPts": 25.3,
+            "rbPts": 32.1,
+            "wrPts": 27.5,
+            "tePts": 12.3
+          },
+          "ranks": {
+            "pointsFor": 5,
+            "pointsAgainst": 4,
+            "qbPts": 1,
+            "rbPts": 9,
+            "wrPts": 8,
+            "tePts": 5
+          }
+        },
+        {
+          "teamId": "london-nopunts",
+          "values": {
+            "pointsFor": 90.52,
+            "pointsAgainst": 147.86,
+            "qbPts": 13.22,
+            "rbPts": 35.7,
+            "wrPts": 14.7,
+            "tePts": 10.9
+          },
+          "ranks": {
+            "pointsFor": 10,
+            "pointsAgainst": 10,
+            "qbPts": 6,
+            "rbPts": 8,
+            "wrPts": 11,
+            "tePts": 7
           }
         }
       ]
