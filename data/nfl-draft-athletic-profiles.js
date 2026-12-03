@@ -46509,6 +46509,26 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.489
     },
     {
+      "nameKey": "justinshorter",
+      "name": "Justin Shorter",
+      "college": "Florida; Penn State",
+      "draftYear": 2023,
+      "draftRound": 5,
+      "draftPick": 150,
+      "heightIn": 76,
+      "weightLb": 227,
+      "ras": {
+        "overall": 6.59,
+        "measuredCount": 6,
+        "size": 9.24,
+        "speed": 3.45,
+        "explosion": 6.17,
+        "agility": null,
+        "strength": 7.51
+      },
+      "draftCapitalScore": 0.331
+    },
+    {
       "nameKey": "georgeshorthose",
       "name": "George Shorthose",
       "college": "Missouri",
@@ -60913,26 +60933,6 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "strength": null
       },
       "draftCapitalScore": 0.571
-    },
-    {
-      "nameKey": "justinshorter",
-      "name": "Justin Shorter",
-      "college": "Florida; Penn State",
-      "draftYear": 2023,
-      "draftRound": 5,
-      "draftPick": 150,
-      "heightIn": 76,
-      "weightLb": 227,
-      "ras": {
-        "overall": 6.59,
-        "measuredCount": 6,
-        "size": 9.24,
-        "speed": 3.45,
-        "explosion": 6.17,
-        "agility": null,
-        "strength": 7.51
-      },
-      "draftCapitalScore": 0.313
     },
     {
       "nameKey": "mickeyshuler",
