@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-07T01:34:14.827Z",
+  "generatedAt": "2026-12-07T10:41:52.643Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -173,17 +173,6 @@ const STATUS_REPORT_DATA = {
           "projPoints": 14.6
         },
         {
-          "name": "Emanuel Wilson",
-          "pos": "RB",
-          "nfl": "SEA",
-          "isStarter": true,
-          "status": null,
-          "flag": false,
-          "lastGamePoints": null,
-          "last3AvgPoints": 0,
-          "projPoints": 8.8
-        },
-        {
           "name": "Carnell Tate",
           "pos": "WR",
           "nfl": "TEN",
@@ -204,6 +193,17 @@ const STATUS_REPORT_DATA = {
           "lastGamePoints": null,
           "last3AvgPoints": 2.5,
           "projPoints": 4.3
+        },
+        {
+          "name": "Velus Jones Jr.",
+          "pos": "RB",
+          "nfl": "SEA",
+          "isStarter": true,
+          "status": null,
+          "flag": false,
+          "lastGamePoints": null,
+          "last3AvgPoints": null,
+          "projPoints": null
         }
       ],
       "flaggedCount": 0
@@ -944,7 +944,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 26.8,
           "last3AvgPoints": 29,
-          "projPoints": 26.7
+          "projPoints": 26.6
         },
         {
           "name": "Denver Broncos",
@@ -1220,7 +1220,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 26.8,
           "last3AvgPoints": 29,
-          "projPoints": 26.7
+          "projPoints": 26.6
         },
         {
           "name": "Denver Broncos",
@@ -1551,7 +1551,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 1.3,
-          "projPoints": 5.6
+          "projPoints": 5.5
         },
         {
           "name": "Parker Washington",
@@ -2347,7 +2347,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 20.4,
           "last3AvgPoints": 23.6,
-          "projPoints": 17.5
+          "projPoints": 17.6
         },
         {
           "name": "Justin Herbert",
@@ -2391,7 +2391,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 10,
           "last3AvgPoints": 9.7,
-          "projPoints": 16.4
+          "projPoints": 16.3
         }
       ],
       "flaggedCount": 0
@@ -3797,7 +3797,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 9,
           "last3AvgPoints": 10,
-          "projPoints": 8.2
+          "projPoints": 8.3
         },
         {
           "name": "Cam Little",
