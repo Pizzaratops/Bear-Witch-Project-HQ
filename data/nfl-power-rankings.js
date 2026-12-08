@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2026-12-07T21:31:48.961Z
+//  Zuletzt synchronisiert: 2026-12-08T06:22:36.796Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -4864,11 +4864,11 @@ const NFL_STANDINGS = {
         "conference": "NFC",
         "division": "East",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "winPct": 0.4166666666666667,
-        "pf": 375,
-        "pa": 351
+        "winPct": 0.38461538461538464,
+        "pf": 385,
+        "pa": 387
       },
       {
         "name": "New York Giants",
@@ -5043,12 +5043,12 @@ const NFL_STANDINGS = {
         "abbr": "SEA",
         "conference": "NFC",
         "division": "West",
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0,
-        "winPct": 0.5454545454545454,
-        "pf": 240,
-        "pa": 195
+        "winPct": 0.5833333333333334,
+        "pf": 276,
+        "pa": 205
       }
     ]
   }
@@ -7852,14 +7852,14 @@ const NFL_OFFDEF = {
         "abbr": "TEN",
         "off": -0.017983147389706466,
         "def": 0.11557888880178976,
-        "offRank": 20,
+        "offRank": 21,
         "defRank": 31
       },
       {
         "abbr": "DEN",
         "off": -0.00786766576199765,
         "def": -0.012649625083323204,
-        "offRank": 19,
+        "offRank": 20,
         "defRank": 12
       },
       {
@@ -7867,7 +7867,7 @@ const NFL_OFFDEF = {
         "off": 0.1118534139803433,
         "def": -0.07991727004409004,
         "offRank": 4,
-        "defRank": 2
+        "defRank": 3
       },
       {
         "abbr": "LV",
@@ -7885,8 +7885,8 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DAL",
-        "off": 0.1415932463580193,
-        "def": 0.1196599728035136,
+        "off": 0.12156932818025665,
+        "def": 0.12598615871270716,
         "offRank": 2,
         "defRank": 32
       },
@@ -7979,7 +7979,7 @@ const NFL_OFFDEF = {
         "off": 0.061523739950075026,
         "def": -0.07939947541007893,
         "offRank": 8,
-        "defRank": 3
+        "defRank": 4
       },
       {
         "abbr": "SF",
@@ -7990,10 +7990,10 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "SEA",
-        "off": -0.025022393032401943,
-        "def": -0.0763024025636653,
-        "offRank": 21,
-        "defRank": 4
+        "off": -0.006752872754702897,
+        "def": -0.08333243404092744,
+        "offRank": 19,
+        "defRank": 2
       }
     ]
   }
