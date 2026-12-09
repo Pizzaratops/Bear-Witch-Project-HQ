@@ -24,7 +24,7 @@
 
 const COLLEGE_SCOUTING = {
   "meta": {
-    "lastSync": "2026-12-08T21:00:19.030Z",
+    "lastSync": "2026-12-09T23:10:11.882Z",
     "currentSeason": 2026,
     "years": [
       2013,
@@ -221197,7 +221197,7 @@ const COLLEGE_SCOUTING = {
           "rushCar": 133,
           "rushTd": 4,
           "recYds": null,
-          "rushCarShare": 18,
+          "rushCarShare": 17.9,
           "recYdShare": 0,
           "usageRush": 17.9,
           "avgPpaRush": -0.002,
@@ -221216,7 +221216,7 @@ const COLLEGE_SCOUTING = {
           "rushCar": 73,
           "rushTd": 2,
           "recYds": 23,
-          "rushCarShare": 9.9,
+          "rushCarShare": 9.8,
           "recYdShare": 2.4,
           "usageRush": 9.9,
           "avgPpaRush": 0.382,
@@ -270319,7 +270319,7 @@ const COLLEGE_SCOUTING = {
         "rushCar": 133,
         "rushTd": 4,
         "recYds": null,
-        "rushCarShare": 18,
+        "rushCarShare": 17.9,
         "recYdShare": 0,
         "usageRush": 17.9,
         "avgPpaRush": -0.002,
@@ -270338,7 +270338,7 @@ const COLLEGE_SCOUTING = {
         "rushCar": 73,
         "rushTd": 2,
         "recYds": 23,
-        "rushCarShare": 9.9,
+        "rushCarShare": 9.8,
         "recYdShare": 2.4,
         "usageRush": 9.9,
         "avgPpaRush": 0.382,
@@ -404918,7 +404918,7 @@ const COLLEGE_SCOUTING = {
           "name": "Charles Perkins",
           "team": "Georgia Tech",
           "year": 2014,
-          "dist": 1.133
+          "dist": 1.132
         },
         {
           "id": "2024_5079591",
@@ -406286,7 +406286,7 @@ const COLLEGE_SCOUTING = {
           "name": "Leo Pulalasi",
           "team": "Washington State",
           "year": 2024,
-          "dist": 0.529
+          "dist": 0.528
         },
         {
           "id": "2024_5121709",
@@ -407301,7 +407301,7 @@ const COLLEGE_SCOUTING = {
           "name": "Cornell Hatcher Jr.",
           "team": "Oregon State",
           "year": 2026,
-          "dist": 0.482
+          "dist": 0.483
         },
         {
           "id": "2022_4430591",
@@ -409108,7 +409108,7 @@ const COLLEGE_SCOUTING = {
           "name": "Rashod Dubinion",
           "team": "Arkansas",
           "year": 2024,
-          "dist": 0.794
+          "dist": 0.793
         },
         {
           "id": "2014_532450",
@@ -419887,7 +419887,7 @@ const COLLEGE_SCOUTING = {
           "name": "Ron Wiggins",
           "team": "Jacksonville State",
           "year": 2023,
-          "dist": 0.794
+          "dist": 0.793
         },
         {
           "id": "2016_4035724",
@@ -420535,7 +420535,7 @@ const COLLEGE_SCOUTING = {
           "name": "Otis Anderson",
           "team": "UCF",
           "year": 2019,
-          "dist": 0.858
+          "dist": 0.859
         },
         {
           "id": "2021_4367728",
@@ -423127,7 +423127,7 @@ const COLLEGE_SCOUTING = {
           "name": "Coleman Bennett",
           "team": "Kennesaw State",
           "year": 2025,
-          "dist": 0.734
+          "dist": 0.733
         },
         {
           "id": "2023_4688835",
@@ -425459,7 +425459,7 @@ const COLLEGE_SCOUTING = {
           "name": "Larry Dixon",
           "team": "Army",
           "year": 2013,
-          "dist": 0.827
+          "dist": 0.828
         }
       ],
       "2024_5114332": [
@@ -425726,7 +425726,7 @@ const COLLEGE_SCOUTING = {
           "name": "Rueben Owens",
           "team": "Texas A&M",
           "year": 2025,
-          "dist": 0.385
+          "dist": 0.386
         },
         {
           "id": "2018_4039503",
@@ -427282,7 +427282,7 @@ const COLLEGE_SCOUTING = {
           "name": "Jaxson Kincaide",
           "team": "Nevada",
           "year": 2016,
-          "dist": 0.946
+          "dist": 0.947
         },
         {
           "id": "2018_4361914",
@@ -431609,7 +431609,7 @@ const COLLEGE_SCOUTING = {
           "name": "Jai'Den Thomas",
           "team": "UNLV",
           "year": 2024,
-          "dist": 0.385
+          "dist": 0.386
         },
         {
           "id": "2018_3925347",
@@ -432566,7 +432566,7 @@ const COLLEGE_SCOUTING = {
           "name": "Dontae Strickland",
           "team": "Syracuse",
           "year": 2018,
-          "dist": 0.434
+          "dist": 0.433
         },
         {
           "id": "2021_4430063",
@@ -438131,7 +438131,7 @@ const COLLEGE_SCOUTING = {
           "name": "Derrius Guice",
           "team": "LSU",
           "year": 2015,
-          "dist": 1.224
+          "dist": 1.225
         }
       ],
       "2025_5141517": [
@@ -444116,7 +444116,7 @@ const COLLEGE_SCOUTING = {
           "name": "Conor Hundley",
           "team": "Akron",
           "year": 2013,
-          "dist": 1.807
+          "dist": 1.808
         },
         {
           "id": "2014_3123042",
@@ -445619,7 +445619,7 @@ const COLLEGE_SCOUTING = {
           "name": "Markese Stepp",
           "team": "Western Kentucky",
           "year": 2023,
-          "dist": 0.503
+          "dist": 0.502
         }
       ],
       "2026_4873442": [
@@ -446181,7 +446181,7 @@ const COLLEGE_SCOUTING = {
           "name": "Kelvin Taylor",
           "team": "Florida",
           "year": 2015,
-          "dist": 0.621
+          "dist": 0.622
         },
         {
           "id": "2024_4426696",
@@ -446887,7 +446887,7 @@ const COLLEGE_SCOUTING = {
           "name": "Miyan Williams",
           "team": "Ohio State",
           "year": 2022,
-          "dist": 0.998
+          "dist": 0.999
         },
         {
           "id": "2017_4244599",
@@ -451186,7 +451186,7 @@ const COLLEGE_SCOUTING = {
           "name": "Rachaad White",
           "team": "Arizona State",
           "year": 2021,
-          "dist": 1.231
+          "dist": 1.232
         },
         {
           "id": "2021_4360691",
@@ -454512,7 +454512,7 @@ const COLLEGE_SCOUTING = {
           "name": "D.J. Williams",
           "team": "Arizona",
           "year": 2023,
-          "dist": 0.775
+          "dist": 0.776
         },
         {
           "id": "2025_5295930",
@@ -455671,7 +455671,7 @@ const COLLEGE_SCOUTING = {
           "name": "Trenten Howland",
           "team": "Indiana",
           "year": 2023,
-          "dist": 0.482
+          "dist": 0.483
         },
         {
           "id": "2016_536240",
@@ -458228,70 +458228,70 @@ const COLLEGE_SCOUTING = {
           "name": "Destin Coates",
           "team": "Georgia State",
           "year": 2019,
-          "dist": 0.735
+          "dist": 0.731
         },
         {
           "id": "2014_515369",
           "name": "Terry Baggett",
           "team": "Army",
           "year": 2014,
-          "dist": 0.875
+          "dist": 0.879
         },
         {
           "id": "2013_109907",
           "name": "Jon Lee",
           "team": "Air Force",
           "year": 2013,
-          "dist": 1.138
+          "dist": 1.135
         },
         {
           "id": "2018_4241145",
           "name": "Logan Wright",
           "team": "Georgia Southern",
           "year": 2018,
-          "dist": 1.2
+          "dist": 1.194
         },
         {
           "id": "2018_3122842",
           "name": "Adam Choice",
           "team": "Clemson",
           "year": 2018,
-          "dist": 1.234
+          "dist": 1.238
         },
         {
           "id": "2019_4040629",
           "name": "Antonio Williams",
           "team": "North Carolina",
           "year": 2019,
-          "dist": 1.25
+          "dist": 1.247
         },
         {
           "id": "2015_3929842",
           "name": "Benton Washington",
           "team": "Air Force",
           "year": 2015,
-          "dist": 1.323
+          "dist": 1.318
         },
         {
           "id": "2023_4676889",
           "name": "Myles Montgomery",
           "team": "Cincinnati",
           "year": 2023,
-          "dist": 1.331
+          "dist": 1.334
         },
         {
           "id": "2018_4360569",
           "name": "Jordan Mason",
           "team": "Georgia Tech",
           "year": 2018,
-          "dist": 1.425
+          "dist": 1.429
         },
         {
           "id": "2016_4036942",
           "name": "Kell Walker",
           "team": "Army",
           "year": 2016,
-          "dist": 1.493
+          "dist": 1.491
         }
       ],
       "2026_5223167": [
@@ -459696,7 +459696,7 @@ const COLLEGE_SCOUTING = {
           "name": "Jarveon Williams",
           "team": "UTSA",
           "year": 2014,
-          "dist": 0.685
+          "dist": 0.686
         },
         {
           "id": "2018_536122",
@@ -459875,7 +459875,7 @@ const COLLEGE_SCOUTING = {
           "name": "Jai'Den Thomas",
           "team": "UNLV",
           "year": 2023,
-          "dist": 0.747
+          "dist": 0.748
         }
       ],
       "2026_5294293": [
