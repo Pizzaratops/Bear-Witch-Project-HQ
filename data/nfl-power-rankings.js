@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2026-12-11T01:15:54.947Z
+//  Zuletzt synchronisiert: 2026-12-11T09:36:51.227Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -5050,6 +5050,392 @@ const NFL_STANDINGS = {
         "pf": 276,
         "pa": 205
       }
+    ],
+    "14": [
+      {
+        "name": "Buffalo Bills",
+        "abbr": "BUF",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 10,
+        "losses": 2,
+        "ties": 0,
+        "winPct": 0.8333333333333334,
+        "pf": 350,
+        "pa": 244
+      },
+      {
+        "name": "Miami Dolphins",
+        "abbr": "MIA",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 1,
+        "losses": 11,
+        "ties": 0,
+        "winPct": 0.08333333333333333,
+        "pf": 179,
+        "pa": 314
+      },
+      {
+        "name": "New England Patriots",
+        "abbr": "NE",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "winPct": 0.5384615384615384,
+        "pf": 291,
+        "pa": 286
+      },
+      {
+        "name": "New York Jets",
+        "abbr": "NYJ",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 4,
+        "losses": 8,
+        "ties": 0,
+        "winPct": 0.3333333333333333,
+        "pf": 244,
+        "pa": 290
+      },
+      {
+        "name": "Baltimore Ravens",
+        "abbr": "BAL",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 4,
+        "losses": 8,
+        "ties": 0,
+        "winPct": 0.3333333333333333,
+        "pf": 265,
+        "pa": 320
+      },
+      {
+        "name": "Cincinnati Bengals",
+        "abbr": "CIN",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 8,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.6666666666666666,
+        "pf": 327,
+        "pa": 251
+      },
+      {
+        "name": "Cleveland Browns",
+        "abbr": "CLE",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.5833333333333334,
+        "pf": 228,
+        "pa": 246
+      },
+      {
+        "name": "Pittsburgh Steelers",
+        "abbr": "PIT",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 8,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.6666666666666666,
+        "pf": 254,
+        "pa": 216
+      },
+      {
+        "name": "Houston Texans",
+        "abbr": "HOU",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "winPct": 0.4166666666666667,
+        "pf": 295,
+        "pa": 258
+      },
+      {
+        "name": "Indianapolis Colts",
+        "abbr": "IND",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 3,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.25,
+        "pf": 241,
+        "pa": 331
+      },
+      {
+        "name": "Jacksonville Jaguars",
+        "abbr": "JAX",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 8,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.6666666666666666,
+        "pf": 333,
+        "pa": 214
+      },
+      {
+        "name": "Tennessee Titans",
+        "abbr": "TEN",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 2,
+        "losses": 10,
+        "ties": 0,
+        "winPct": 0.16666666666666666,
+        "pf": 244,
+        "pa": 347
+      },
+      {
+        "name": "Denver Broncos",
+        "abbr": "DEN",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 9,
+        "losses": 3,
+        "ties": 0,
+        "winPct": 0.75,
+        "pf": 282,
+        "pa": 247
+      },
+      {
+        "name": "Kansas City Chiefs",
+        "abbr": "KC",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 9,
+        "losses": 3,
+        "ties": 0,
+        "winPct": 0.75,
+        "pf": 298,
+        "pa": 186
+      },
+      {
+        "name": "Las Vegas Raiders",
+        "abbr": "LV",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "winPct": 0.4166666666666667,
+        "pf": 291,
+        "pa": 340
+      },
+      {
+        "name": "Los Angeles Chargers",
+        "abbr": "LAC",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 1,
+        "losses": 11,
+        "ties": 0,
+        "winPct": 0.08333333333333333,
+        "pf": 190,
+        "pa": 321
+      },
+      {
+        "name": "Dallas Cowboys",
+        "abbr": "DAL",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "winPct": 0.38461538461538464,
+        "pf": 385,
+        "pa": 387
+      },
+      {
+        "name": "New York Giants",
+        "abbr": "NYG",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 7,
+        "losses": 4,
+        "ties": 1,
+        "winPct": 0.625,
+        "pf": 283,
+        "pa": 277
+      },
+      {
+        "name": "Philadelphia Eagles",
+        "abbr": "PHI",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 4,
+        "losses": 8,
+        "ties": 0,
+        "winPct": 0.3333333333333333,
+        "pf": 244,
+        "pa": 314
+      },
+      {
+        "name": "Washington Commanders",
+        "abbr": "WSH",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 5,
+        "losses": 6,
+        "ties": 1,
+        "winPct": 0.4583333333333333,
+        "pf": 265,
+        "pa": 287
+      },
+      {
+        "name": "Chicago Bears",
+        "abbr": "CHI",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 10,
+        "losses": 2,
+        "ties": 0,
+        "winPct": 0.8333333333333334,
+        "pf": 328,
+        "pa": 241
+      },
+      {
+        "name": "Detroit Lions",
+        "abbr": "DET",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 9,
+        "losses": 3,
+        "ties": 0,
+        "winPct": 0.75,
+        "pf": 343,
+        "pa": 271
+      },
+      {
+        "name": "Green Bay Packers",
+        "abbr": "GB",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.5833333333333334,
+        "pf": 272,
+        "pa": 267
+      },
+      {
+        "name": "Minnesota Vikings",
+        "abbr": "MIN",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "winPct": 0.7692307692307693,
+        "pf": 254,
+        "pa": 201
+      },
+      {
+        "name": "Atlanta Falcons",
+        "abbr": "ATL",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 3,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.25,
+        "pf": 227,
+        "pa": 306
+      },
+      {
+        "name": "Carolina Panthers",
+        "abbr": "CAR",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 6,
+        "losses": 6,
+        "ties": 0,
+        "winPct": 0.5,
+        "pf": 309,
+        "pa": 319
+      },
+      {
+        "name": "New Orleans Saints",
+        "abbr": "NO",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 3,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.25,
+        "pf": 244,
+        "pa": 309
+      },
+      {
+        "name": "Tampa Bay Buccaneers",
+        "abbr": "TB",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 4,
+        "losses": 8,
+        "ties": 0,
+        "winPct": 0.3333333333333333,
+        "pf": 263,
+        "pa": 259
+      },
+      {
+        "name": "Arizona Cardinals",
+        "abbr": "ARI",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.3076923076923077,
+        "pf": 247,
+        "pa": 388
+      },
+      {
+        "name": "Los Angeles Rams",
+        "abbr": "LAR",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.5833333333333334,
+        "pf": 284,
+        "pa": 217
+      },
+      {
+        "name": "San Francisco 49ers",
+        "abbr": "SF",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 11,
+        "losses": 1,
+        "ties": 0,
+        "winPct": 0.9166666666666666,
+        "pf": 369,
+        "pa": 246
+      },
+      {
+        "name": "Seattle Seahawks",
+        "abbr": "SEA",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.5833333333333334,
+        "pf": 276,
+        "pa": 205
+      }
     ]
   }
 };
@@ -7980,6 +8366,232 @@ const NFL_OFFDEF = {
         "def": -0.07939947541007893,
         "offRank": 8,
         "defRank": 4
+      },
+      {
+        "abbr": "SF",
+        "off": 0.2020553968851255,
+        "def": -0.0003927432437447515,
+        "offRank": 1,
+        "defRank": 14
+      },
+      {
+        "abbr": "SEA",
+        "off": -0.006752872754702897,
+        "def": -0.08333243404092744,
+        "offRank": 19,
+        "defRank": 2
+      }
+    ],
+    "14": [
+      {
+        "abbr": "BUF",
+        "off": 0.10796275582126406,
+        "def": -0.0204593317379097,
+        "offRank": 5,
+        "defRank": 11
+      },
+      {
+        "abbr": "MIA",
+        "off": -0.10003021633630463,
+        "def": 0.06876869712020953,
+        "offRank": 30,
+        "defRank": 28
+      },
+      {
+        "abbr": "NE",
+        "off": 0.020279492101555847,
+        "def": 0.019935926917558675,
+        "offRank": 12,
+        "defRank": 17
+      },
+      {
+        "abbr": "NYJ",
+        "off": 0.013581691216462037,
+        "def": 0.04249196945459561,
+        "offRank": 15,
+        "defRank": 22
+      },
+      {
+        "abbr": "BAL",
+        "off": 0.019135314782189623,
+        "def": 0.04781666347951972,
+        "offRank": 14,
+        "defRank": 25
+      },
+      {
+        "abbr": "CIN",
+        "off": 0.10494259431125362,
+        "def": 0.01196857910358621,
+        "offRank": 6,
+        "defRank": 16
+      },
+      {
+        "abbr": "CLE",
+        "off": -0.02861324523441519,
+        "def": -0.024786056756341265,
+        "offRank": 23,
+        "defRank": 9
+      },
+      {
+        "abbr": "PIT",
+        "off": -0.025571427189274888,
+        "def": -0.04430191414305617,
+        "offRank": 22,
+        "defRank": 7
+      },
+      {
+        "abbr": "HOU",
+        "off": 0.03872564879929056,
+        "def": -0.005880207946140605,
+        "offRank": 11,
+        "defRank": 13
+      },
+      {
+        "abbr": "IND",
+        "off": -0.10289479204808719,
+        "def": 0.04285620414887739,
+        "offRank": 31,
+        "defRank": 23
+      },
+      {
+        "abbr": "JAX",
+        "off": 0.09368909622320504,
+        "def": -0.08638944926025956,
+        "offRank": 7,
+        "defRank": 1
+      },
+      {
+        "abbr": "TEN",
+        "off": -0.017983147389706466,
+        "def": 0.11557888880178976,
+        "offRank": 21,
+        "defRank": 31
+      },
+      {
+        "abbr": "DEN",
+        "off": -0.00786766576199765,
+        "def": -0.012649625083323204,
+        "offRank": 20,
+        "defRank": 12
+      },
+      {
+        "abbr": "KC",
+        "off": 0.1118534139803433,
+        "def": -0.07991727004409004,
+        "offRank": 4,
+        "defRank": 4
+      },
+      {
+        "abbr": "LV",
+        "off": 0.0015029499003175605,
+        "def": 0.0960270323752464,
+        "offRank": 17,
+        "defRank": 30
+      },
+      {
+        "abbr": "LAC",
+        "off": -0.13994823915524646,
+        "def": 0.0528767668464046,
+        "offRank": 32,
+        "defRank": 26
+      },
+      {
+        "abbr": "DAL",
+        "off": 0.12156932818025665,
+        "def": 0.12598615871270716,
+        "offRank": 2,
+        "defRank": 32
+      },
+      {
+        "abbr": "NYG",
+        "off": 0.006579346905359151,
+        "def": 0.0073408980608974045,
+        "offRank": 16,
+        "defRank": 15
+      },
+      {
+        "abbr": "PHI",
+        "off": -0.07866975987329415,
+        "def": 0.059429299857355095,
+        "offRank": 28,
+        "defRank": 27
+      },
+      {
+        "abbr": "WSH",
+        "off": 0.0008989150199433789,
+        "def": 0.035120305197940224,
+        "offRank": 18,
+        "defRank": 19
+      },
+      {
+        "abbr": "CHI",
+        "off": 0.03950041963023259,
+        "def": -0.03640820546017235,
+        "offRank": 10,
+        "defRank": 8
+      },
+      {
+        "abbr": "DET",
+        "off": 0.11553752643181672,
+        "def": 0.037392754177856966,
+        "offRank": 3,
+        "defRank": 21
+      },
+      {
+        "abbr": "GB",
+        "off": 0.019837583256403852,
+        "def": -0.024770452048620474,
+        "offRank": 13,
+        "defRank": 10
+      },
+      {
+        "abbr": "MIN",
+        "off": -0.05992126421605347,
+        "def": -0.08255723761496522,
+        "offRank": 27,
+        "defRank": 3
+      },
+      {
+        "abbr": "ATL",
+        "off": -0.0837667441890955,
+        "def": 0.0270790351920183,
+        "offRank": 29,
+        "defRank": 18
+      },
+      {
+        "abbr": "CAR",
+        "off": 0.046391207605257376,
+        "def": 0.04536230424169025,
+        "offRank": 9,
+        "defRank": 24
+      },
+      {
+        "abbr": "NO",
+        "off": -0.03677955330328607,
+        "def": 0.03710783409323877,
+        "offRank": 24,
+        "defRank": 20
+      },
+      {
+        "abbr": "TB",
+        "off": -0.045088021563440495,
+        "def": -0.052199221284284336,
+        "offRank": 25,
+        "defRank": 6
+      },
+      {
+        "abbr": "ARI",
+        "off": -0.057202421893821576,
+        "def": 0.09317316085141567,
+        "offRank": 26,
+        "defRank": 29
+      },
+      {
+        "abbr": "LAR",
+        "off": 0.061523739950075026,
+        "def": -0.07939947541007893,
+        "offRank": 8,
+        "defRank": 5
       },
       {
         "abbr": "SF",
