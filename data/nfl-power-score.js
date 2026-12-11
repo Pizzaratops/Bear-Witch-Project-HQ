@@ -4,7 +4,7 @@
 //  AUTO-GENERIERT von scripts/sync-nfl-power-score.js über die GitHub
 //  Action ".github/workflows/sync-nfl-power-score.yml". Nicht von Hand
 //  editieren — Änderungen werden beim nächsten Sync überschrieben.
-//  Zuletzt synchronisiert: 2026-12-11T01:18:47.262Z
+//  Zuletzt synchronisiert: 2026-12-11T09:37:41.113Z
 //
 //  6 Kategorien, datengestützt ausgewählt (siehe Kommentar oben im
 //  Script für die Korrelationsanalyse gegen echte Season-Siege
@@ -16367,6 +16367,1260 @@ const NFL_POWER_SCORE = {
               "rushDefEpa": 5,
               "pointsFor": 4,
               "pointsAgainst": 6
+            }
+          }
+        ]
+      },
+      "14": {
+        "cumulative": [
+          {
+            "abbr": "BUF",
+            "values": {
+              "passOffEpa": 0.115,
+              "turnoverDiff": -0.33,
+              "passDefEpa": -0.025,
+              "rushDefEpa": -0.01,
+              "pointsFor": 29.17,
+              "pointsAgainst": 20.33
+            },
+            "ranks": {
+              "passOffEpa": 8,
+              "turnoverDiff": 23,
+              "passDefEpa": 10,
+              "rushDefEpa": 20,
+              "pointsFor": 3,
+              "pointsAgainst": 8
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "MIA",
+            "values": {
+              "passOffEpa": -0.142,
+              "turnoverDiff": -0.17,
+              "passDefEpa": 0.206,
+              "rushDefEpa": -0.069,
+              "pointsFor": 14.92,
+              "pointsAgainst": 26.17
+            },
+            "ranks": {
+              "passOffEpa": 29,
+              "turnoverDiff": 21,
+              "passDefEpa": 32,
+              "rushDefEpa": 4,
+              "pointsFor": 32,
+              "pointsAgainst": 23
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "NE",
+            "values": {
+              "passOffEpa": 0.054,
+              "turnoverDiff": -0.46,
+              "passDefEpa": 0.075,
+              "rushDefEpa": -0.054,
+              "pointsFor": 22.38,
+              "pointsAgainst": 22
+            },
+            "ranks": {
+              "passOffEpa": 15,
+              "turnoverDiff": 26,
+              "passDefEpa": 21,
+              "rushDefEpa": 8,
+              "pointsFor": 17,
+              "pointsAgainst": 15
+            },
+            "gamesPlayed": 13
+          },
+          {
+            "abbr": "NYJ",
+            "values": {
+              "passOffEpa": 0.07,
+              "turnoverDiff": 0.33,
+              "passDefEpa": 0.087,
+              "rushDefEpa": -0.008,
+              "pointsFor": 20.33,
+              "pointsAgainst": 24.17
+            },
+            "ranks": {
+              "passOffEpa": 13,
+              "turnoverDiff": 9,
+              "passDefEpa": 23,
+              "rushDefEpa": 21,
+              "pointsFor": 22,
+              "pointsAgainst": 20
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "BAL",
+            "values": {
+              "passOffEpa": 0.047,
+              "turnoverDiff": -0.58,
+              "passDefEpa": 0.108,
+              "rushDefEpa": -0.028,
+              "pointsFor": 22.08,
+              "pointsAgainst": 26.67
+            },
+            "ranks": {
+              "passOffEpa": 17,
+              "turnoverDiff": 28,
+              "passDefEpa": 26,
+              "rushDefEpa": 15,
+              "pointsFor": 18,
+              "pointsAgainst": 26
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "CIN",
+            "values": {
+              "passOffEpa": 0.203,
+              "turnoverDiff": 0.17,
+              "passDefEpa": 0.005,
+              "rushDefEpa": 0.021,
+              "pointsFor": 27.25,
+              "pointsAgainst": 20.92
+            },
+            "ranks": {
+              "passOffEpa": 2,
+              "turnoverDiff": 15,
+              "passDefEpa": 13,
+              "rushDefEpa": 29,
+              "pointsFor": 7,
+              "pointsAgainst": 12
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "CLE",
+            "values": {
+              "passOffEpa": 0.016,
+              "turnoverDiff": 0.08,
+              "passDefEpa": -0.015,
+              "rushDefEpa": -0.035,
+              "pointsFor": 19,
+              "pointsAgainst": 20.5
+            },
+            "ranks": {
+              "passOffEpa": 19,
+              "turnoverDiff": 16,
+              "passDefEpa": 11,
+              "rushDefEpa": 11,
+              "pointsFor": 28,
+              "pointsAgainst": 9
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "PIT",
+            "values": {
+              "passOffEpa": -0.036,
+              "turnoverDiff": 0.67,
+              "passDefEpa": -0.03,
+              "rushDefEpa": -0.062,
+              "pointsFor": 21.17,
+              "pointsAgainst": 18
+            },
+            "ranks": {
+              "passOffEpa": 25,
+              "turnoverDiff": 2,
+              "passDefEpa": 8,
+              "rushDefEpa": 7,
+              "pointsFor": 21,
+              "pointsAgainst": 5
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "HOU",
+            "values": {
+              "passOffEpa": 0.114,
+              "turnoverDiff": 0.33,
+              "passDefEpa": 0.023,
+              "rushDefEpa": -0.045,
+              "pointsFor": 24.58,
+              "pointsAgainst": 21.5
+            },
+            "ranks": {
+              "passOffEpa": 9,
+              "turnoverDiff": 10,
+              "passDefEpa": 15,
+              "rushDefEpa": 9,
+              "pointsFor": 10,
+              "pointsAgainst": 13
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "IND",
+            "values": {
+              "passOffEpa": -0.181,
+              "turnoverDiff": -1,
+              "passDefEpa": 0.067,
+              "rushDefEpa": 0.013,
+              "pointsFor": 20.08,
+              "pointsAgainst": 27.58
+            },
+            "ranks": {
+              "passOffEpa": 32,
+              "turnoverDiff": 31,
+              "passDefEpa": 19,
+              "rushDefEpa": 27,
+              "pointsFor": 26,
+              "pointsAgainst": 28
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "JAX",
+            "values": {
+              "passOffEpa": 0.139,
+              "turnoverDiff": 0.33,
+              "passDefEpa": -0.078,
+              "rushDefEpa": -0.092,
+              "pointsFor": 27.75,
+              "pointsAgainst": 17.83
+            },
+            "ranks": {
+              "passOffEpa": 6,
+              "turnoverDiff": 11,
+              "passDefEpa": 5,
+              "rushDefEpa": 1,
+              "pointsFor": 5,
+              "pointsAgainst": 4
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "TEN",
+            "values": {
+              "passOffEpa": -0.03,
+              "turnoverDiff": -0.08,
+              "passDefEpa": 0.195,
+              "rushDefEpa": 0.012,
+              "pointsFor": 20.33,
+              "pointsAgainst": 28.92
+            },
+            "ranks": {
+              "passOffEpa": 23,
+              "turnoverDiff": 19,
+              "passDefEpa": 30,
+              "rushDefEpa": 25,
+              "pointsFor": 23,
+              "pointsAgainst": 30
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "DEN",
+            "values": {
+              "passOffEpa": 0.01,
+              "turnoverDiff": 0.25,
+              "passDefEpa": -0.011,
+              "rushDefEpa": -0.014,
+              "pointsFor": 23.5,
+              "pointsAgainst": 20.58
+            },
+            "ranks": {
+              "passOffEpa": 20,
+              "turnoverDiff": 14,
+              "passDefEpa": 12,
+              "rushDefEpa": 19,
+              "pointsFor": 14,
+              "pointsAgainst": 11
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "KC",
+            "values": {
+              "passOffEpa": 0.172,
+              "turnoverDiff": 0.5,
+              "passDefEpa": -0.111,
+              "rushDefEpa": -0.034,
+              "pointsFor": 24.83,
+              "pointsAgainst": 15.5
+            },
+            "ranks": {
+              "passOffEpa": 4,
+              "turnoverDiff": 5,
+              "passDefEpa": 1,
+              "rushDefEpa": 12,
+              "pointsFor": 9,
+              "pointsAgainst": 2
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "LV",
+            "values": {
+              "passOffEpa": 0.108,
+              "turnoverDiff": 0.33,
+              "passDefEpa": 0.161,
+              "rushDefEpa": 0.019,
+              "pointsFor": 24.25,
+              "pointsAgainst": 28.33
+            },
+            "ranks": {
+              "passOffEpa": 10,
+              "turnoverDiff": 12,
+              "passDefEpa": 28,
+              "rushDefEpa": 28,
+              "pointsFor": 11,
+              "pointsAgainst": 29
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "LAC",
+            "values": {
+              "passOffEpa": -0.163,
+              "turnoverDiff": -0.58,
+              "passDefEpa": 0.132,
+              "rushDefEpa": -0.031,
+              "pointsFor": 15.83,
+              "pointsAgainst": 26.75
+            },
+            "ranks": {
+              "passOffEpa": 30,
+              "turnoverDiff": 29,
+              "passDefEpa": 27,
+              "rushDefEpa": 13,
+              "pointsFor": 31,
+              "pointsAgainst": 27
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "DAL",
+            "values": {
+              "passOffEpa": 0.171,
+              "turnoverDiff": -0.38,
+              "passDefEpa": 0.186,
+              "rushDefEpa": 0.047,
+              "pointsFor": 29.62,
+              "pointsAgainst": 29.77
+            },
+            "ranks": {
+              "passOffEpa": 5,
+              "turnoverDiff": 24,
+              "passDefEpa": 29,
+              "rushDefEpa": 32,
+              "pointsFor": 2,
+              "pointsAgainst": 31
+            },
+            "gamesPlayed": 13
+          },
+          {
+            "abbr": "NYG",
+            "values": {
+              "passOffEpa": 0.045,
+              "turnoverDiff": -0.17,
+              "passDefEpa": 0.012,
+              "rushDefEpa": 0.001,
+              "pointsFor": 23.58,
+              "pointsAgainst": 23.08
+            },
+            "ranks": {
+              "passOffEpa": 18,
+              "turnoverDiff": 22,
+              "passDefEpa": 14,
+              "rushDefEpa": 23,
+              "pointsFor": 13,
+              "pointsAgainst": 18
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "PHI",
+            "values": {
+              "passOffEpa": -0.094,
+              "turnoverDiff": -0.42,
+              "passDefEpa": 0.097,
+              "rushDefEpa": 0.012,
+              "pointsFor": 20.33,
+              "pointsAgainst": 26.17
+            },
+            "ranks": {
+              "passOffEpa": 27,
+              "turnoverDiff": 25,
+              "passDefEpa": 24,
+              "rushDefEpa": 26,
+              "pointsFor": 24,
+              "pointsAgainst": 24
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "WSH",
+            "values": {
+              "passOffEpa": -0.007,
+              "turnoverDiff": 0.92,
+              "passDefEpa": 0.058,
+              "rushDefEpa": 0.002,
+              "pointsFor": 22.08,
+              "pointsAgainst": 23.92
+            },
+            "ranks": {
+              "passOffEpa": 22,
+              "turnoverDiff": 1,
+              "passDefEpa": 17,
+              "rushDefEpa": 24,
+              "pointsFor": 19,
+              "pointsAgainst": 19
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "CHI",
+            "values": {
+              "passOffEpa": 0.091,
+              "turnoverDiff": 0,
+              "passDefEpa": -0.07,
+              "rushDefEpa": 0.021,
+              "pointsFor": 27.33,
+              "pointsAgainst": 20.08
+            },
+            "ranks": {
+              "passOffEpa": 11,
+              "turnoverDiff": 18,
+              "passDefEpa": 7,
+              "rushDefEpa": 30,
+              "pointsFor": 6,
+              "pointsAgainst": 7
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "DET",
+            "values": {
+              "passOffEpa": 0.198,
+              "turnoverDiff": 0.33,
+              "passDefEpa": 0.072,
+              "rushDefEpa": -0.03,
+              "pointsFor": 28.58,
+              "pointsAgainst": 22.58
+            },
+            "ranks": {
+              "passOffEpa": 3,
+              "turnoverDiff": 13,
+              "passDefEpa": 20,
+              "rushDefEpa": 14,
+              "pointsFor": 4,
+              "pointsAgainst": 17
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "GB",
+            "values": {
+              "passOffEpa": 0.12,
+              "turnoverDiff": 0.42,
+              "passDefEpa": -0.026,
+              "rushDefEpa": -0.021,
+              "pointsFor": 22.67,
+              "pointsAgainst": 22.25
+            },
+            "ranks": {
+              "passOffEpa": 7,
+              "turnoverDiff": 8,
+              "passDefEpa": 9,
+              "rushDefEpa": 16,
+              "pointsFor": 16,
+              "pointsAgainst": 16
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "MIN",
+            "values": {
+              "passOffEpa": -0.031,
+              "turnoverDiff": 0.54,
+              "passDefEpa": -0.107,
+              "rushDefEpa": -0.041,
+              "pointsFor": 19.54,
+              "pointsAgainst": 15.46
+            },
+            "ranks": {
+              "passOffEpa": 24,
+              "turnoverDiff": 4,
+              "passDefEpa": 2,
+              "rushDefEpa": 10,
+              "pointsFor": 27,
+              "pointsAgainst": 1
+            },
+            "gamesPlayed": 13
+          },
+          {
+            "abbr": "ATL",
+            "values": {
+              "passOffEpa": -0.17,
+              "turnoverDiff": -1.17,
+              "passDefEpa": 0.105,
+              "rushDefEpa": -0.078,
+              "pointsFor": 18.92,
+              "pointsAgainst": 25.5
+            },
+            "ranks": {
+              "passOffEpa": 31,
+              "turnoverDiff": 32,
+              "passDefEpa": 25,
+              "rushDefEpa": 2,
+              "pointsFor": 30,
+              "pointsAgainst": 21
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "CAR",
+            "values": {
+              "passOffEpa": 0.057,
+              "turnoverDiff": 0.5,
+              "passDefEpa": 0.058,
+              "rushDefEpa": 0.024,
+              "pointsFor": 25.75,
+              "pointsAgainst": 26.58
+            },
+            "ranks": {
+              "passOffEpa": 14,
+              "turnoverDiff": 6,
+              "passDefEpa": 18,
+              "rushDefEpa": 31,
+              "pointsFor": 8,
+              "pointsAgainst": 25
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "NO",
+            "values": {
+              "passOffEpa": -0.004,
+              "turnoverDiff": -0.92,
+              "passDefEpa": 0.086,
+              "rushDefEpa": -0.02,
+              "pointsFor": 20.33,
+              "pointsAgainst": 25.75
+            },
+            "ranks": {
+              "passOffEpa": 21,
+              "turnoverDiff": 30,
+              "passDefEpa": 22,
+              "rushDefEpa": 18,
+              "pointsFor": 25,
+              "pointsAgainst": 22
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "TB",
+            "values": {
+              "passOffEpa": -0.117,
+              "turnoverDiff": 0.5,
+              "passDefEpa": -0.08,
+              "rushDefEpa": -0.007,
+              "pointsFor": 21.92,
+              "pointsAgainst": 21.58
+            },
+            "ranks": {
+              "passOffEpa": 28,
+              "turnoverDiff": 7,
+              "passDefEpa": 4,
+              "rushDefEpa": 22,
+              "pointsFor": 20,
+              "pointsAgainst": 14
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "ARI",
+            "values": {
+              "passOffEpa": -0.073,
+              "turnoverDiff": -0.46,
+              "passDefEpa": 0.198,
+              "rushDefEpa": -0.021,
+              "pointsFor": 19,
+              "pointsAgainst": 29.85
+            },
+            "ranks": {
+              "passOffEpa": 26,
+              "turnoverDiff": 27,
+              "passDefEpa": 31,
+              "rushDefEpa": 17,
+              "pointsFor": 29,
+              "pointsAgainst": 32
+            },
+            "gamesPlayed": 13
+          },
+          {
+            "abbr": "LAR",
+            "values": {
+              "passOffEpa": 0.089,
+              "turnoverDiff": 0.08,
+              "passDefEpa": -0.077,
+              "rushDefEpa": -0.076,
+              "pointsFor": 23.67,
+              "pointsAgainst": 18.08
+            },
+            "ranks": {
+              "passOffEpa": 12,
+              "turnoverDiff": 17,
+              "passDefEpa": 6,
+              "rushDefEpa": 3,
+              "pointsFor": 12,
+              "pointsAgainst": 6
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "SF",
+            "values": {
+              "passOffEpa": 0.308,
+              "turnoverDiff": 0.58,
+              "passDefEpa": 0.042,
+              "rushDefEpa": -0.069,
+              "pointsFor": 30.75,
+              "pointsAgainst": 20.5
+            },
+            "ranks": {
+              "passOffEpa": 1,
+              "turnoverDiff": 3,
+              "passDefEpa": 16,
+              "rushDefEpa": 5,
+              "pointsFor": 1,
+              "pointsAgainst": 10
+            },
+            "gamesPlayed": 12
+          },
+          {
+            "abbr": "SEA",
+            "values": {
+              "passOffEpa": 0.053,
+              "turnoverDiff": -0.08,
+              "passDefEpa": -0.088,
+              "rushDefEpa": -0.069,
+              "pointsFor": 23,
+              "pointsAgainst": 17.08
+            },
+            "ranks": {
+              "passOffEpa": 16,
+              "turnoverDiff": 20,
+              "passDefEpa": 3,
+              "rushDefEpa": 6,
+              "pointsFor": 15,
+              "pointsAgainst": 3
+            },
+            "gamesPlayed": 12
+          }
+        ],
+        "weekly": [
+          {
+            "abbr": "BUF",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "MIA",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "NE",
+            "values": {
+              "passOffEpa": -0.301,
+              "turnoverDiff": 1,
+              "passDefEpa": -0.064,
+              "rushDefEpa": -0.332,
+              "pointsFor": 9,
+              "pointsAgainst": 10
+            },
+            "ranks": {
+              "passOffEpa": 2,
+              "turnoverDiff": 1,
+              "passDefEpa": 2,
+              "rushDefEpa": 1,
+              "pointsFor": 2,
+              "pointsAgainst": 2
+            }
+          },
+          {
+            "abbr": "NYJ",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "BAL",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "CIN",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "CLE",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "PIT",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "HOU",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "IND",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "JAX",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "TEN",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "DEN",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "KC",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "LV",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "LAC",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "DAL",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "NYG",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "PHI",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "WSH",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "CHI",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "DET",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "GB",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "MIN",
+            "values": {
+              "passOffEpa": -0.064,
+              "turnoverDiff": -1,
+              "passDefEpa": -0.301,
+              "rushDefEpa": -0.203,
+              "pointsFor": 10,
+              "pointsAgainst": 9
+            },
+            "ranks": {
+              "passOffEpa": 1,
+              "turnoverDiff": 2,
+              "passDefEpa": 1,
+              "rushDefEpa": 2,
+              "pointsFor": 1,
+              "pointsAgainst": 1
+            }
+          },
+          {
+            "abbr": "ATL",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "CAR",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "NO",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "TB",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "ARI",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "LAR",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "SF",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            }
+          },
+          {
+            "abbr": "SEA",
+            "values": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
+            },
+            "ranks": {
+              "passOffEpa": null,
+              "turnoverDiff": null,
+              "passDefEpa": null,
+              "rushDefEpa": null,
+              "pointsFor": null,
+              "pointsAgainst": null
             }
           }
         ]
