@@ -20,7 +20,7 @@
 
 const NFL_PROFILE_COMP = {
   "meta": {
-    "builtAt": "2026-12-13T00:44:13.514Z",
+    "builtAt": "2026-12-13T23:34:42.626Z",
     "matchFeatures": {
       "QB": [
         "avgPpaPass",
@@ -351190,7 +351190,7 @@ const NFL_PROFILE_COMP = {
           "name": "Oscar Delp",
           "team": "Georgia",
           "year": 2025,
-          "dist": 2.523,
+          "dist": 2.32,
           "draftYear": 2026,
           "draftRound": 3,
           "draftPick": 73,
@@ -351202,7 +351202,7 @@ const NFL_PROFILE_COMP = {
           "name": "Davis Allen",
           "team": "Clemson",
           "year": 2022,
-          "dist": 2.679,
+          "dist": 2.452,
           "draftYear": 2023,
           "draftRound": 5,
           "draftPick": 175,
@@ -351210,23 +351210,11 @@ const NFL_PROFILE_COMP = {
           "draftCapitalScore": 0.313
         },
         {
-          "id": "nfl_2026_bauersharp",
-          "name": "Bauer Sharp",
-          "team": "LSU",
-          "year": 2025,
-          "dist": 2.902,
-          "draftYear": 2026,
-          "draftRound": 6,
-          "draftPick": 185,
-          "ras": 6.01,
-          "draftCapitalScore": 0.209
-        },
-        {
           "id": "nfl_2018_daltonschultz",
           "name": "Dalton Schultz",
           "team": "Stanford",
           "year": 2017,
-          "dist": 2.943,
+          "dist": 2.795,
           "draftYear": 2018,
           "draftRound": 4,
           "draftPick": 137,
@@ -351238,7 +351226,7 @@ const NFL_PROFILE_COMP = {
           "name": "Daniel Bellinger",
           "team": "San Diego State",
           "year": 2021,
-          "dist": 2.961,
+          "dist": 2.821,
           "draftYear": 2022,
           "draftRound": 4,
           "draftPick": 112,
@@ -351246,35 +351234,11 @@ const NFL_PROFILE_COMP = {
           "draftCapitalScore": 0.338
         },
         {
-          "id": "nfl_2026_marlinklein",
-          "name": "Marlin Klein",
-          "team": "Michigan",
-          "year": 2025,
-          "dist": 3.17,
-          "draftYear": 2026,
-          "draftRound": 2,
-          "draftPick": 59,
-          "ras": 5.63,
-          "draftCapitalScore": 0.511
-        },
-        {
-          "id": "nfl_2018_durhamsmythe",
-          "name": "Durham Smythe",
-          "team": "Notre Dame",
-          "year": 2017,
-          "dist": 3.195,
-          "draftYear": 2018,
-          "draftRound": 4,
-          "draftPick": 123,
-          "ras": 3.97,
-          "draftCapitalScore": 0.338
-        },
-        {
           "id": "nfl_2020_stephensullivan",
           "name": "Stephen Sullivan",
           "team": "LSU",
           "year": 2018,
-          "dist": 3.252,
+          "dist": 2.945,
           "draftYear": 2020,
           "draftRound": 7,
           "draftPick": 251,
@@ -351282,11 +351246,23 @@ const NFL_PROFILE_COMP = {
           "draftCapitalScore": 0.174
         },
         {
+          "id": "nfl_2026_bauersharp",
+          "name": "Bauer Sharp",
+          "team": "LSU",
+          "year": 2025,
+          "dist": 2.95,
+          "draftYear": 2026,
+          "draftRound": 6,
+          "draftPick": 185,
+          "ras": 6.01,
+          "draftCapitalScore": 0.209
+        },
+        {
           "id": "nfl_2026_joeroyer",
           "name": "Joe Royer",
           "team": "Cincinnati",
           "year": 2025,
-          "dist": 3.278,
+          "dist": 3.042,
           "draftYear": 2026,
           "draftRound": 5,
           "draftPick": 170,
@@ -351294,16 +351270,40 @@ const NFL_PROFILE_COMP = {
           "draftCapitalScore": 0.313
         },
         {
+          "id": "nfl_2018_durhamsmythe",
+          "name": "Durham Smythe",
+          "team": "Notre Dame",
+          "year": 2017,
+          "dist": 3.084,
+          "draftYear": 2018,
+          "draftRound": 4,
+          "draftPick": 123,
+          "ras": 3.97,
+          "draftCapitalScore": 0.338
+        },
+        {
           "id": "nfl_2019_noahfant",
           "name": "Noah Fant",
           "team": "Iowa",
           "year": 2018,
-          "dist": 3.386,
+          "dist": 3.114,
           "draftYear": 2019,
           "draftRound": 1,
           "draftPick": 20,
           "ras": 7.16,
           "draftCapitalScore": 0.571
+        },
+        {
+          "id": "nfl_2026_marlinklein",
+          "name": "Marlin Klein",
+          "team": "Michigan",
+          "year": 2025,
+          "dist": 3.115,
+          "draftYear": 2026,
+          "draftRound": 2,
+          "draftPick": 59,
+          "ras": 5.63,
+          "draftCapitalScore": 0.511
         }
       ],
       "2026_5212655": [
@@ -386926,8 +386926,8 @@ const NFL_PROFILE_COMP = {
         "recShare": 17.6,
         "ydShare": 36.1,
         "tdShare": 50.4,
-        "avgPPA": 7.6,
-        "usageOverall": 0.8,
+        "avgPPA": 14.3,
+        "usageOverall": 3.4,
         "heightIn": 93.3,
         "weightLb": 9.2
       },
