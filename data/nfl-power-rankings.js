@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2026-12-15T04:41:19.091Z
+//  Zuletzt synchronisiert: 2026-12-15T14:35:25.583Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -8434,9 +8434,9 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "PIT",
-        "off": -0.025571427189274888,
-        "def": -0.04430191414305617,
-        "offRank": 23,
+        "off": -0.046078654203528836,
+        "def": -0.0407093151668393,
+        "offRank": 25,
         "defRank": 6
       },
       {
@@ -8455,10 +8455,10 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "JAX",
-        "off": 0.09368909622320504,
-        "def": -0.08638944926025956,
+        "off": 0.08582516980768691,
+        "def": -0.1028811307724348,
         "offRank": 7,
-        "defRank": 2
+        "defRank": 1
       },
       {
         "abbr": "TEN",
@@ -8569,14 +8569,14 @@ const NFL_OFFDEF = {
         "abbr": "NO",
         "off": -0.0260114603478916,
         "def": 0.06238216559507396,
-        "offRank": 24,
+        "offRank": 23,
         "defRank": 26
       },
       {
         "abbr": "TB",
         "off": -0.030257914364374295,
         "def": -0.035120790355398744,
-        "offRank": 25,
+        "offRank": 24,
         "defRank": 8
       },
       {
@@ -8605,7 +8605,7 @@ const NFL_OFFDEF = {
         "off": 0.011310276771399239,
         "def": -0.08981807091511665,
         "offRank": 15,
-        "defRank": 1
+        "defRank": 2
       }
     ]
   }
