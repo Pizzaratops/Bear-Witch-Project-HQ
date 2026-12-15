@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2026-12-15T02:59:42.662Z
+//  Zuletzt synchronisiert: 2026-12-15T04:41:19.091Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -5142,11 +5142,11 @@ const NFL_STANDINGS = {
         "conference": "AFC",
         "division": "North",
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "winPct": 0.6666666666666666,
-        "pf": 254,
-        "pa": 216
+        "winPct": 0.6153846153846154,
+        "pf": 263,
+        "pa": 243
       },
       {
         "name": "Houston Texans",
@@ -5177,12 +5177,12 @@ const NFL_STANDINGS = {
         "abbr": "JAX",
         "conference": "AFC",
         "division": "South",
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "ties": 0,
-        "winPct": 0.6666666666666666,
-        "pf": 333,
-        "pa": 214
+        "winPct": 0.6923076923076923,
+        "pf": 360,
+        "pa": 223
       },
       {
         "name": "Tennessee Titans",
