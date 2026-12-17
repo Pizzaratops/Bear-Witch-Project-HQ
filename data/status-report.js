@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-17T07:53:28.965Z",
+  "generatedAt": "2026-12-17T14:44:08.983Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -597,7 +597,7 @@ const STATUS_REPORT_DATA = {
           "name": "George Kittle",
           "pos": "TE",
           "nfl": "SF",
-          "isStarter": true,
+          "isStarter": false,
           "status": null,
           "flag": false,
           "lastGamePoints": null,
@@ -1143,7 +1143,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 8.6,
           "last3AvgPoints": 9.1,
-          "projPoints": 13.2
+          "projPoints": 13
         },
         {
           "name": "Josh Jacobs",
@@ -1706,7 +1706,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.6,
           "last3AvgPoints": 4.6,
-          "projPoints": 8.4
+          "projPoints": 8.6
         },
         {
           "name": "Carnell Tate",
@@ -2192,7 +2192,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 3,
           "last3AvgPoints": 2.9,
-          "projPoints": 7.6
+          "projPoints": 7.5
         },
         {
           "name": "Amon-Ra St. Brown",
@@ -4174,7 +4174,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.6,
           "last3AvgPoints": 4.6,
-          "projPoints": 8.4
+          "projPoints": 8.6
         },
         {
           "name": "Jalon Daniels",
