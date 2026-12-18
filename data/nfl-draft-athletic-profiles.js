@@ -2745,18 +2745,6 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.614
     },
     {
-      "nameKey": "jeffgraham",
-      "name": "Jeff Graham",
-      "college": "California State - Long Beach",
-      "draftYear": 1991,
-      "draftRound": 2,
-      "draftPick": 46,
-      "heightIn": 77,
-      "weightLb": 220,
-      "ras": null,
-      "draftCapitalScore": 0.603
-    },
-    {
       "nameKey": "kentgraham",
       "name": "Kent Graham",
       "college": "Ohio State; Notre Dame",
@@ -9591,6 +9579,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.372
     },
     {
+      "nameKey": "edwardanthony",
+      "name": "Edward Anthony",
+      "college": "North Carolina",
+      "draftYear": 1984,
+      "draftRound": 3,
+      "draftPick": 69,
+      "heightIn": 71,
+      "weightLb": 212,
+      "ras": null,
+      "draftCapitalScore": 0.372
+    },
+    {
       "nameKey": "driarcher",
       "name": "Dri Archer",
       "college": "Kent State",
@@ -11257,6 +11257,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 206,
       "ras": null,
       "draftCapitalScore": 0.523
+    },
+    {
+      "nameKey": "tombrown",
+      "name": "Tom Brown",
+      "college": "Pittsburgh",
+      "draftYear": 1987,
+      "draftRound": 7,
+      "draftPick": 182,
+      "heightIn": 73,
+      "weightLb": 223,
+      "ras": null,
+      "draftCapitalScore": 0.149
     },
     {
       "nameKey": "kelvinbryant",
@@ -15087,6 +15099,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.149
     },
     {
+      "nameKey": "fernandarsgillespie",
+      "name": "Fernandars Gillespie",
+      "college": "William Jewell College",
+      "draftYear": 1984,
+      "draftRound": 12,
+      "draftPick": 332,
+      "heightIn": 70,
+      "weightLb": 185,
+      "ras": null,
+      "draftCapitalScore": 0.165
+    },
+    {
       "nameKey": "mikegillislee",
       "name": "Mike Gillislee",
       "college": "Florida",
@@ -15673,6 +15697,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 216,
       "ras": null,
       "draftCapitalScore": 0.249
+    },
+    {
+      "nameKey": "mikegunter",
+      "name": "Mike Gunter",
+      "college": "Tulsa",
+      "draftYear": 1984,
+      "draftRound": 4,
+      "draftPick": 107,
+      "heightIn": 71,
+      "weightLb": 205,
+      "ras": null,
+      "draftCapitalScore": 0.246
     },
     {
       "nameKey": "toddgurley",
@@ -18243,6 +18279,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.372
     },
     {
+      "nameKey": "kenjohnson",
+      "name": "Ken Johnson",
+      "college": "Miami",
+      "draftYear": 1979,
+      "draftRound": 11,
+      "draftPick": 284,
+      "heightIn": 74,
+      "weightLb": 220,
+      "ras": null,
+      "draftCapitalScore": 0.165
+    },
+    {
       "nameKey": "kermitjohnson",
       "name": "Kermit Johnson",
       "college": "UCLA",
@@ -18648,6 +18696,30 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "agility": 7.7,
         "strength": null
       },
+      "draftCapitalScore": 0.451
+    },
+    {
+      "nameKey": "keithjones",
+      "name": "Keith Jones",
+      "college": "Nebraska",
+      "draftYear": 1988,
+      "draftRound": 6,
+      "draftPick": 147,
+      "heightIn": 69,
+      "weightLb": 179,
+      "ras": null,
+      "draftCapitalScore": 0.249
+    },
+    {
+      "nameKey": "keithjones",
+      "name": "Keith Jones",
+      "college": "Illinois",
+      "draftYear": 1989,
+      "draftRound": 3,
+      "draftPick": 62,
+      "heightIn": 73,
+      "weightLb": 210,
+      "ras": null,
       "draftCapitalScore": 0.451
     },
     {
@@ -24967,6 +25039,30 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.246
     },
     {
+      "nameKey": "jamesstewart",
+      "name": "James Stewart",
+      "college": "Miami",
+      "draftYear": 1995,
+      "draftRound": 5,
+      "draftPick": 157,
+      "heightIn": 74,
+      "weightLb": 238,
+      "ras": null,
+      "draftCapitalScore": 0.249
+    },
+    {
+      "nameKey": "jamesstewart",
+      "name": "James Stewart",
+      "college": "Tennessee",
+      "draftYear": 1995,
+      "draftRound": 1,
+      "draftPick": 19,
+      "heightIn": 73,
+      "weightLb": 224,
+      "ras": null,
+      "draftCapitalScore": 0.523
+    },
+    {
       "nameKey": "jonathanstewart",
       "name": "Jonathan Stewart",
       "college": "Oregon",
@@ -25005,6 +25101,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "strength": 0.53
       },
       "draftCapitalScore": 0.165
+    },
+    {
+      "nameKey": "michaelstrachan",
+      "name": "Michael Strachan",
+      "college": "Iowa State",
+      "draftYear": 1975,
+      "draftRound": 9,
+      "draftPick": 216,
+      "heightIn": 72,
+      "weightLb": 199,
+      "ras": null,
+      "draftCapitalScore": 0.149
     },
     {
       "nameKey": "stevestrachan",
@@ -25521,6 +25629,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 228,
       "ras": null,
       "draftCapitalScore": 0.372
+    },
+    {
+      "nameKey": "anthonythompson",
+      "name": "Anthony Thompson",
+      "college": "Indiana",
+      "draftYear": 1990,
+      "draftRound": 2,
+      "draftPick": 31,
+      "heightIn": 71,
+      "weightLb": 207,
+      "ras": null,
+      "draftCapitalScore": 0.523
     },
     {
       "nameKey": "christhompson",
@@ -26391,6 +26511,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.165
     },
     {
+      "nameKey": "edwinwatson",
+      "name": "Edwin Watson",
+      "college": "Purdue",
+      "draftYear": 1998,
+      "draftRound": 7,
+      "draftPick": 218,
+      "heightIn": 72,
+      "weightLb": 225,
+      "ras": null,
+      "draftCapitalScore": 0.149
+    },
+    {
       "nameKey": "rickywatters",
       "name": "Ricky Watters",
       "college": "Notre Dame",
@@ -27195,6 +27327,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.165
     },
     {
+      "nameKey": "kevinwilliams",
+      "name": "Kevin Williams",
+      "college": "UCLA",
+      "draftYear": 1993,
+      "draftRound": 5,
+      "draftPick": 126,
+      "heightIn": 72,
+      "weightLb": 215,
+      "ras": null,
+      "draftCapitalScore": 0.246
+    },
+    {
       "nameKey": "kyrenwilliams",
       "name": "Kyren Williams",
       "college": "Notre Dame",
@@ -27786,6 +27930,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftRound": 3,
       "draftPick": 95,
       "heightIn": 68,
+      "weightLb": 205,
+      "ras": null,
+      "draftCapitalScore": 0.372
+    },
+    {
+      "nameKey": "abdulkarimaljabbar",
+      "name": "Abdul-Karim al-Jabbar",
+      "college": "UCLA",
+      "draftYear": 1996,
+      "draftRound": 3,
+      "draftPick": 80,
+      "heightIn": 71,
       "weightLb": 205,
       "ras": null,
       "draftCapitalScore": 0.372
@@ -30447,6 +30603,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 181,
       "ras": null,
       "draftCapitalScore": 0.593
+    },
+    {
+      "nameKey": "ronbrown",
+      "name": "Ron Brown",
+      "college": "Colorado; Pasadena College",
+      "draftYear": 1986,
+      "draftRound": 6,
+      "draftPick": 139,
+      "heightIn": 70,
+      "weightLb": 186,
+      "ras": null,
+      "draftCapitalScore": 0.298
     },
     {
       "nameKey": "timbrown",
@@ -35053,6 +35221,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.331
     },
     {
+      "nameKey": "robertgaddis",
+      "name": "Robert Gaddis",
+      "college": "Mississippi Valley State University",
+      "draftYear": 1975,
+      "draftRound": 13,
+      "draftPick": 337,
+      "heightIn": 71,
+      "weightLb": 178,
+      "ras": null,
+      "draftCapitalScore": 0.25
+    },
+    {
       "nameKey": "jabargaffney",
       "name": "Jabar Gaffney",
       "college": "Florida",
@@ -35713,6 +35893,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.331
     },
     {
+      "nameKey": "jeffgraham",
+      "name": "Jeff Graham",
+      "college": "Ohio State",
+      "draftYear": 1991,
+      "draftRound": 2,
+      "draftPick": 46,
+      "heightIn": 74,
+      "weightLb": 206,
+      "ras": null,
+      "draftCapitalScore": 0.593
+    },
+    {
       "nameKey": "trevorgraham",
       "name": "Trevor Graham",
       "college": "N.C. State",
@@ -36025,6 +36217,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftPick": 304,
       "heightIn": 73,
       "weightLb": 197,
+      "ras": null,
+      "draftCapitalScore": 0.25
+    },
+    {
+      "nameKey": "stevegriffin",
+      "name": "Steve Griffin",
+      "college": "Purdue",
+      "draftYear": 1986,
+      "draftRound": 12,
+      "draftPick": 308,
+      "heightIn": 71,
+      "weightLb": 198,
       "ras": null,
       "draftCapitalScore": 0.25
     },
@@ -38041,6 +38245,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.593
     },
     {
+      "nameKey": "raghibismail",
+      "name": "Raghib Ismail",
+      "college": "Notre Dame",
+      "draftYear": 1991,
+      "draftRound": 4,
+      "draftPick": 100,
+      "heightIn": 71,
+      "weightLb": 188,
+      "ras": null,
+      "draftCapitalScore": 0.489
+    },
+    {
       "nameKey": "alfredjackson",
       "name": "Alfred Jackson",
       "college": "Texas",
@@ -39267,6 +39483,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "strength": 3.05
       },
       "draftCapitalScore": 0.298
+    },
+    {
+      "nameKey": "christjones",
+      "name": "Chris T. Jones",
+      "college": "Miami",
+      "draftYear": 1995,
+      "draftRound": 3,
+      "draftPick": 78,
+      "heightIn": 75,
+      "weightLb": 209,
+      "ras": null,
+      "draftCapitalScore": 0.489
     },
     {
       "nameKey": "daryljones",
@@ -41427,6 +41655,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 203,
       "ras": null,
       "draftCapitalScore": 0.25
+    },
+    {
+      "nameKey": "johnniemcdaniel",
+      "name": "Johnnie McDaniel",
+      "college": "Lincoln University (MO)",
+      "draftYear": 1974,
+      "draftRound": 8,
+      "draftPick": 202,
+      "heightIn": 73,
+      "weightLb": 193,
+      "ras": null,
+      "draftCapitalScore": 0.261
     },
     {
       "nameKey": "orlandomcdaniel",
@@ -48817,6 +49057,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.489
     },
     {
+      "nameKey": "kennethtoler",
+      "name": "Kenneth Toler",
+      "college": "Mississippi",
+      "draftYear": 1981,
+      "draftRound": 7,
+      "draftPick": 185,
+      "heightIn": 74,
+      "weightLb": 195,
+      "ras": null,
+      "draftCapitalScore": 0.261
+    },
+    {
       "nameKey": "kadariustoney",
       "name": "Kadarius Toney",
       "college": "Florida",
@@ -49933,6 +50185,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.298
     },
     {
+      "nameKey": "donaldwestbrook",
+      "name": "Donald Westbrook",
+      "college": "Nebraska",
+      "draftYear": 1975,
+      "draftRound": 6,
+      "draftPick": 131,
+      "heightIn": 70,
+      "weightLb": 185,
+      "ras": null,
+      "draftCapitalScore": 0.298
+    },
+    {
       "nameKey": "michaelwestbrook",
       "name": "Michael Westbrook",
       "college": "Colorado",
@@ -50515,6 +50779,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "strength": null
       },
       "draftCapitalScore": 0.68
+    },
+    {
+      "nameKey": "kevinrwilliams",
+      "name": "Kevin R. Williams",
+      "college": "Miami",
+      "draftYear": 1993,
+      "draftRound": 2,
+      "draftPick": 46,
+      "heightIn": 69,
+      "weightLb": 195,
+      "ras": null,
+      "draftCapitalScore": 0.593
     },
     {
       "nameKey": "kevinwilliams",
@@ -51871,6 +52147,26 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.511
     },
     {
+      "nameKey": "billybaber",
+      "name": "Billy Baber",
+      "college": "Virginia",
+      "draftYear": 2001,
+      "draftRound": 5,
+      "draftPick": 141,
+      "heightIn": 76,
+      "weightLb": 260,
+      "ras": {
+        "overall": 5.07,
+        "measuredCount": 8,
+        "size": 4.38,
+        "speed": 4.98,
+        "explosion": 2.34,
+        "agility": 7.47,
+        "strength": 6.19
+      },
+      "draftCapitalScore": 0.313
+    },
+    {
       "nameKey": "kennardbackman",
       "name": "Kennard Backman",
       "college": "UAB",
@@ -51941,6 +52237,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "strength": null
       },
       "draftCapitalScore": 0.174
+    },
+    {
+      "nameKey": "bradbanta",
+      "name": "Brad Banta",
+      "college": "USC",
+      "draftYear": 1994,
+      "draftRound": 4,
+      "draftPick": 106,
+      "heightIn": 78,
+      "weightLb": 257,
+      "ras": null,
+      "draftCapitalScore": 0.338
     },
     {
       "nameKey": "mikebarber",
@@ -53151,6 +53459,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.209
     },
     {
+      "nameKey": "cameroncleeland",
+      "name": "Cameron Cleeland",
+      "college": "Washington",
+      "draftYear": 1998,
+      "draftRound": 2,
+      "draftPick": 40,
+      "heightIn": 77,
+      "weightLb": 270,
+      "ras": null,
+      "draftCapitalScore": 0.511
+    },
+    {
       "nameKey": "tonycline",
       "name": "Tony Cline",
       "college": "Stanford",
@@ -53369,6 +53689,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "weightLb": 255,
       "ras": null,
       "draftCapitalScore": 0.39
+    },
+    {
+      "nameKey": "jamescorbett",
+      "name": "James Corbett",
+      "college": "Pittsburgh",
+      "draftYear": 1977,
+      "draftRound": 7,
+      "draftPick": 194,
+      "heightIn": 76,
+      "weightLb": 218,
+      "ras": null,
+      "draftCapitalScore": 0.209
     },
     {
       "nameKey": "fredcornwell",
@@ -60547,6 +60879,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftCapitalScore": 0.313
     },
     {
+      "nameKey": "nickysavoie",
+      "name": "Nicky Savoie",
+      "college": "LSU; Gulf Coast CC",
+      "draftYear": 1997,
+      "draftRound": 6,
+      "draftPick": 165,
+      "heightIn": 77,
+      "weightLb": 253,
+      "ras": null,
+      "draftCapitalScore": 0.313
+    },
+    {
       "nameKey": "johnsawyer",
       "name": "John Sawyer",
       "college": "Southern Mississippi",
@@ -61197,6 +61541,18 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
         "strength": 0.59
       },
       "draftCapitalScore": 0.313
+    },
+    {
+      "nameKey": "kevinsmith",
+      "name": "Kevin Smith",
+      "college": "UCLA",
+      "draftYear": 1992,
+      "draftRound": 7,
+      "draftPick": 185,
+      "heightIn": 76,
+      "weightLb": 265,
+      "ras": null,
+      "draftCapitalScore": 0.209
     },
     {
       "nameKey": "williesmith",

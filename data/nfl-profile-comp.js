@@ -20,7 +20,7 @@
 
 const NFL_PROFILE_COMP = {
   "meta": {
-    "builtAt": "2026-12-17T15:29:35.263Z",
+    "builtAt": "2026-12-18T14:46:46.519Z",
     "matchFeatures": {
       "QB": [
         "avgPpaPass",
@@ -356070,25 +356070,25 @@ const NFL_PROFILE_COMP = {
     "QB": {
       "poolSize": 132,
       "matched": 132,
-      "unmatched": 434,
+      "unmatched": 433,
       "targetsWithComps": 363
     },
     "RB": {
       "poolSize": 217,
       "matched": 217,
-      "unmatched": 1050,
+      "unmatched": 1064,
       "targetsWithComps": 842
     },
     "WR": {
       "poolSize": 364,
       "matched": 364,
-      "unmatched": 1138,
+      "unmatched": 1148,
       "targetsWithComps": 1298
     },
     "TE": {
       "poolSize": 158,
       "matched": 158,
-      "unmatched": 575,
+      "unmatched": 581,
       "targetsWithComps": 415
     }
   },
