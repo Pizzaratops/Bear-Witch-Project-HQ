@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-18T07:28:58.743Z",
+  "generatedAt": "2026-12-18T14:29:36.714Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -1154,7 +1154,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 18.1,
           "last3AvgPoints": 14.4,
-          "projPoints": 16.5
+          "projPoints": 16.6
         },
         {
           "name": "Tyler Bass",
@@ -1717,7 +1717,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.2,
           "last3AvgPoints": 25.3,
-          "projPoints": 15.6
+          "projPoints": 15.5
         },
         {
           "name": "Nicholas Singleton",
@@ -1816,7 +1816,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 26.5,
           "last3AvgPoints": 22.5,
-          "projPoints": 16.1
+          "projPoints": 16
         },
         {
           "name": "Brenton Strange",
@@ -1938,7 +1938,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.2,
           "last3AvgPoints": 25.3,
-          "projPoints": 15.6
+          "projPoints": 15.5
         },
         {
           "name": "Malachi Fields",
@@ -2892,17 +2892,6 @@ const STATUS_REPORT_DATA = {
           "projPoints": 13.4
         },
         {
-          "name": "Fernando Mendoza",
-          "pos": "QB",
-          "nfl": "LV",
-          "isStarter": false,
-          "status": null,
-          "flag": false,
-          "lastGamePoints": 10.3,
-          "last3AvgPoints": 11.2,
-          "projPoints": 14.4
-        },
-        {
           "name": "Sione Vaki",
           "pos": "RB",
           "nfl": "DET",
@@ -2923,6 +2912,17 @@ const STATUS_REPORT_DATA = {
           "lastGamePoints": null,
           "last3AvgPoints": null,
           "projPoints": 7.6
+        },
+        {
+          "name": "Raheim Sanders",
+          "pos": "RB",
+          "nfl": "CLE",
+          "isStarter": false,
+          "status": null,
+          "flag": false,
+          "lastGamePoints": null,
+          "last3AvgPoints": null,
+          "projPoints": 12.5
         }
       ],
       "flaggedCount": 0
@@ -4133,17 +4133,6 @@ const STATUS_REPORT_DATA = {
           "projPoints": 9.2
         },
         {
-          "name": "George Holani",
-          "pos": "RB",
-          "nfl": "SEA",
-          "isStarter": false,
-          "status": "IR",
-          "flag": false,
-          "lastGamePoints": null,
-          "last3AvgPoints": null,
-          "projPoints": null
-        },
-        {
           "name": "Xavier Restrepo",
           "pos": "WR",
           "nfl": "TEN",
@@ -4224,7 +4213,7 @@ const STATUS_REPORT_DATA = {
           "name": "Mike Gesicki",
           "pos": "TE",
           "nfl": "CIN",
-          "isStarter": true,
+          "isStarter": false,
           "status": null,
           "flag": false,
           "lastGamePoints": 5.9,
@@ -4307,6 +4296,17 @@ const STATUS_REPORT_DATA = {
           "lastGamePoints": 14.9,
           "last3AvgPoints": 13.4,
           "projPoints": 11
+        },
+        {
+          "name": "Tommy Tremble",
+          "pos": "TE",
+          "nfl": "CAR",
+          "isStarter": true,
+          "status": null,
+          "flag": false,
+          "lastGamePoints": 25.7,
+          "last3AvgPoints": 11.7,
+          "projPoints": 10.5
         },
         {
           "name": "Jahan Dotson",
