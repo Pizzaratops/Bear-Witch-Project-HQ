@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2026-12-22T01:55:43.110Z
+//  Zuletzt synchronisiert: 2026-12-22T14:43:06.257Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -5467,12 +5467,12 @@ const NFL_STANDINGS = {
         "abbr": "NE",
         "conference": "AFC",
         "division": "East",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "winPct": 0.5384615384615384,
-        "pf": 291,
-        "pa": 286
+        "winPct": 0.5714285714285714,
+        "pf": 314,
+        "pa": 306
       },
       {
         "name": "New York Jets",
@@ -5600,11 +5600,11 @@ const NFL_STANDINGS = {
         "conference": "AFC",
         "division": "West",
         "wins": 9,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "winPct": 0.6923076923076923,
-        "pf": 318,
-        "pa": 216
+        "winPct": 0.6428571428571429,
+        "pf": 338,
+        "pa": 239
       },
       {
         "name": "Las Vegas Raiders",
@@ -9011,10 +9011,10 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.020279492101555847,
-        "def": 0.019935926917558675,
+        "off": 0.020933444940931398,
+        "def": 0.012070428888127874,
         "offRank": 13,
-        "defRank": 16
+        "defRank": 14
       },
       {
         "abbr": "NYJ",
@@ -9034,7 +9034,7 @@ const NFL_OFFDEF = {
         "abbr": "CIN",
         "off": 0.09176622442919301,
         "def": 0.03850746071659219,
-        "offRank": 7,
+        "offRank": 6,
         "defRank": 23
       },
       {
@@ -9063,7 +9063,7 @@ const NFL_OFFDEF = {
         "off": -0.07333219894120835,
         "def": 0.017321755626272056,
         "offRank": 29,
-        "defRank": 15
+        "defRank": 16
       },
       {
         "abbr": "JAX",
@@ -9088,9 +9088,9 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "KC",
-        "off": 0.10235921005738019,
-        "def": -0.07595289162781489,
-        "offRank": 5,
+        "off": 0.08880996753289841,
+        "def": -0.06750944485316324,
+        "offRank": 7,
         "defRank": 4
       },
       {
@@ -9119,7 +9119,7 @@ const NFL_OFFDEF = {
         "off": 0.00269552969047114,
         "def": 0.015727741743545343,
         "offRank": 18,
-        "defRank": 14
+        "defRank": 15
       },
       {
         "abbr": "PHI",
@@ -9174,7 +9174,7 @@ const NFL_OFFDEF = {
         "abbr": "CAR",
         "off": 0.09334186167645037,
         "def": 0.0516268194798259,
-        "offRank": 6,
+        "offRank": 5,
         "defRank": 26
       },
       {
