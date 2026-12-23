@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-23T00:01:42.343Z",
+  "generatedAt": "2026-12-23T07:59:44.729Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -834,7 +834,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 10.8,
           "last3AvgPoints": 8,
-          "projPoints": 6.9
+          "projPoints": 6.8
         },
         {
           "name": "Daniel Jones",
@@ -878,7 +878,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.9,
           "last3AvgPoints": 6.6,
-          "projPoints": 8.9
+          "projPoints": 9
         },
         {
           "name": "Brian Robinson Jr.",
@@ -1000,7 +1000,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.4,
           "last3AvgPoints": 16.2,
-          "projPoints": 13.8
+          "projPoints": 13.9
         },
         {
           "name": "Brock Bowers",
@@ -1750,7 +1750,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 14,
           "last3AvgPoints": 14.4,
-          "projPoints": 7.2
+          "projPoints": 7.3
         },
         {
           "name": "Cade Otton",
@@ -1982,7 +1982,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 30.5,
           "last3AvgPoints": 26.3,
-          "projPoints": 16.9
+          "projPoints": 17
         },
         {
           "name": "Tucker Kraft",
@@ -2126,7 +2126,7 @@ const STATUS_REPORT_DATA = {
           "flag": true,
           "lastGamePoints": null,
           "last3AvgPoints": 10.6,
-          "projPoints": 4.8
+          "projPoints": 4.9
         },
         {
           "name": "Patrick Mahomes",
@@ -2690,7 +2690,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 12.2,
           "last3AvgPoints": 13.6,
-          "projPoints": 8.8
+          "projPoints": 8.7
         }
       ],
       "flaggedCount": 4
@@ -3875,7 +3875,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 4.5,
           "last3AvgPoints": 7.4,
-          "projPoints": 4.4
+          "projPoints": 4.5
         },
         {
           "name": "Brock Bowers",
@@ -4163,7 +4163,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.4,
           "last3AvgPoints": 16.2,
-          "projPoints": 13.8
+          "projPoints": 13.9
         },
         {
           "name": "Ladd McConkey",
