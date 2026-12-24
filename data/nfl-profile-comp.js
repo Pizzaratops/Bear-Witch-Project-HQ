@@ -20,7 +20,7 @@
 
 const NFL_PROFILE_COMP = {
   "meta": {
-    "builtAt": "2026-12-23T16:07:06.120Z",
+    "builtAt": "2026-12-24T15:30:57.433Z",
     "matchFeatures": {
       "QB": [
         "avgPpaPass",
@@ -227110,128 +227110,6 @@ const NFL_PROFILE_COMP = {
           "draftCapitalScore": 0.39
         }
       ],
-      "2024_4702913": [
-        {
-          "id": "nfl_2025_elijaharroyo",
-          "name": "Elijah Arroyo",
-          "team": "Miami",
-          "year": 2024,
-          "dist": 0.951,
-          "draftYear": 2025,
-          "draftRound": 2,
-          "draftPick": 50,
-          "ras": 5.43,
-          "draftCapitalScore": 0.511
-        },
-        {
-          "id": "nfl_2022_grantcalcaterra",
-          "name": "Grant Calcaterra",
-          "team": "SMU",
-          "year": 2021,
-          "dist": 1.609,
-          "draftYear": 2022,
-          "draftRound": 6,
-          "draftPick": 198,
-          "ras": 4.87,
-          "draftCapitalScore": 0.209
-        },
-        {
-          "id": "nfl_2024_devinculp",
-          "name": "Devin Culp",
-          "team": "Washington",
-          "year": 2023,
-          "dist": 1.845,
-          "draftYear": 2024,
-          "draftRound": 7,
-          "draftPick": 246,
-          "ras": 5.15,
-          "draftCapitalScore": 0.174
-        },
-        {
-          "id": "nfl_2019_dawsonknox",
-          "name": "Dawson Knox",
-          "team": "Ole Miss",
-          "year": 2018,
-          "dist": 1.876,
-          "draftYear": 2019,
-          "draftRound": 3,
-          "draftPick": 96,
-          "ras": 4.53,
-          "draftCapitalScore": 0.39
-        },
-        {
-          "id": "nfl_2025_orondegadsden",
-          "name": "Oronde Gadsden II",
-          "team": "Syracuse",
-          "year": 2024,
-          "dist": 1.933,
-          "draftYear": 2025,
-          "draftRound": 5,
-          "draftPick": 165,
-          "ras": 3.97,
-          "draftCapitalScore": 0.313
-        },
-        {
-          "id": "nfl_2018_ianthomas",
-          "name": "Ian Thomas",
-          "team": "Indiana",
-          "year": 2017,
-          "dist": 2.144,
-          "draftYear": 2018,
-          "draftRound": 4,
-          "draftPick": 101,
-          "ras": 6.48,
-          "draftCapitalScore": 0.39
-        },
-        {
-          "id": "nfl_2024_cadestover",
-          "name": "Cade Stover",
-          "team": "Ohio State",
-          "year": 2023,
-          "dist": 2.165,
-          "draftYear": 2024,
-          "draftRound": 4,
-          "draftPick": 123,
-          "ras": 4.75,
-          "draftCapitalScore": 0.338
-        },
-        {
-          "id": "nfl_2023_brentonstrange",
-          "name": "Brenton Strange",
-          "team": "Penn State",
-          "year": 2022,
-          "dist": 2.204,
-          "draftYear": 2023,
-          "draftRound": 2,
-          "draftPick": 61,
-          "ras": 5.9,
-          "draftCapitalScore": 0.511
-        },
-        {
-          "id": "nfl_2024_tannermclachlan",
-          "name": "Tanner McLachlan",
-          "team": "Arizona",
-          "year": 2023,
-          "dist": 2.248,
-          "draftYear": 2024,
-          "draftRound": 6,
-          "draftPick": 194,
-          "ras": 6.1,
-          "draftCapitalScore": 0.209
-        },
-        {
-          "id": "nfl_2024_bensinnott",
-          "name": "Ben Sinnott",
-          "team": "Kansas State",
-          "year": 2023,
-          "dist": 2.32,
-          "draftYear": 2024,
-          "draftRound": 2,
-          "draftPick": 53,
-          "ras": 7.26,
-          "draftCapitalScore": 0.511
-        }
-      ],
       "2024_4709651": [
         {
           "id": "nfl_2025_elijaharroyo",
@@ -234550,128 +234428,6 @@ const NFL_PROFILE_COMP = {
           "draftPick": 221,
           "ras": 6.47,
           "draftCapitalScore": 0.174
-        }
-      ],
-      "2025_4702913": [
-        {
-          "id": "nfl_2023_cameronlatu",
-          "name": "Cameron Latu",
-          "team": "Alabama",
-          "year": 2022,
-          "dist": 1.199,
-          "draftYear": 2023,
-          "draftRound": 3,
-          "draftPick": 101,
-          "ras": 1.84,
-          "draftCapitalScore": 0.39
-        },
-        {
-          "id": "nfl_2022_nickmuse",
-          "name": "Nick Muse",
-          "team": "South Carolina",
-          "year": 2021,
-          "dist": 1.424,
-          "draftYear": 2022,
-          "draftRound": 7,
-          "draftPick": 227,
-          "ras": null,
-          "draftCapitalScore": 0.174
-        },
-        {
-          "id": "nfl_2019_irvsmith",
-          "name": "Irv Smith Jr.",
-          "team": "Alabama",
-          "year": 2018,
-          "dist": 1.445,
-          "draftYear": 2019,
-          "draftRound": 2,
-          "draftPick": 50,
-          "ras": 3.86,
-          "draftCapitalScore": 0.511
-        },
-        {
-          "id": "nfl_2022_cadeotton",
-          "name": "Cade Otton",
-          "team": "Washington",
-          "year": 2021,
-          "dist": 1.457,
-          "draftYear": 2022,
-          "draftRound": 4,
-          "draftPick": 106,
-          "ras": 4.02,
-          "draftCapitalScore": 0.338
-        },
-        {
-          "id": "nfl_2019_alizemack",
-          "name": "Alize Mack",
-          "team": "Notre Dame",
-          "year": 2018,
-          "dist": 1.461,
-          "draftYear": 2019,
-          "draftRound": 7,
-          "draftPick": 231,
-          "ras": 5.61,
-          "draftCapitalScore": 0.174
-        },
-        {
-          "id": "nfl_2026_maxklare",
-          "name": "Max Klare",
-          "team": "Ohio State",
-          "year": 2025,
-          "dist": 1.53,
-          "draftYear": 2026,
-          "draftRound": 2,
-          "draftPick": 61,
-          "ras": 2.43,
-          "draftCapitalScore": 0.511
-        },
-        {
-          "id": "nfl_2026_jackendries",
-          "name": "Jack Endries",
-          "team": "Texas",
-          "year": 2025,
-          "dist": 1.564,
-          "draftYear": 2026,
-          "draftRound": 7,
-          "draftPick": 221,
-          "ras": 6.47,
-          "draftCapitalScore": 0.174
-        },
-        {
-          "id": "nfl_2021_tommytremble",
-          "name": "Tommy Tremble",
-          "team": "Notre Dame",
-          "year": 2020,
-          "dist": 1.572,
-          "draftYear": 2021,
-          "draftRound": 3,
-          "draftPick": 83,
-          "ras": 5.6,
-          "draftCapitalScore": 0.39
-        },
-        {
-          "id": "nfl_2026_oscardelp",
-          "name": "Oscar Delp",
-          "team": "Georgia",
-          "year": 2025,
-          "dist": 1.581,
-          "draftYear": 2026,
-          "draftRound": 3,
-          "draftPick": 73,
-          "ras": 3.66,
-          "draftCapitalScore": 0.39
-        },
-        {
-          "id": "nfl_2022_jeremyruckert",
-          "name": "Jeremy Ruckert",
-          "team": "Ohio State",
-          "year": 2021,
-          "dist": 1.641,
-          "draftYear": 2022,
-          "draftRound": 3,
-          "draftPick": 101,
-          "ras": 4.16,
-          "draftCapitalScore": 0.39
         }
       ],
       "2025_4709804": [
@@ -245801,7 +245557,7 @@ const NFL_PROFILE_COMP = {
       "poolSize": 158,
       "matched": 158,
       "unmatched": 581,
-      "targetsWithComps": 283
+      "targetsWithComps": 281
     }
   },
   "feats": {
@@ -268213,15 +267969,6 @@ const NFL_PROFILE_COMP = {
         "heightIn": 10.1,
         "weightLb": 0
       },
-      "2024_4702913": {
-        "recShare": 15.1,
-        "ydShare": 20.2,
-        "tdShare": 49.6,
-        "avgPPA": 96.6,
-        "usageOverall": 26.1,
-        "heightIn": 38.7,
-        "weightLb": 19.3
-      },
       "2024_4709651": {
         "recShare": 5,
         "ydShare": 8.4,
@@ -268761,15 +268508,6 @@ const NFL_PROFILE_COMP = {
         "usageOverall": 47.9,
         "heightIn": 10.1,
         "weightLb": 78.2
-      },
-      "2025_4702913": {
-        "recShare": 16.8,
-        "ydShare": 16.8,
-        "tdShare": 21,
-        "avgPPA": 7.6,
-        "usageOverall": 26.9,
-        "heightIn": 38.7,
-        "weightLb": 19.3
       },
       "2025_4709804": {
         "recShare": 6.7,
