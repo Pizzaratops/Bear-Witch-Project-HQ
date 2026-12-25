@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2026-12-25T15:32:26.388Z
+//  Zuletzt synchronisiert: 2026-12-25T23:21:10.228Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -6069,12 +6069,12 @@ const NFL_STANDINGS = {
         "abbr": "CHI",
         "conference": "NFC",
         "division": "North",
-        "wins": 11,
+        "wins": 12,
         "losses": 3,
         "ties": 0,
-        "winPct": 0.7857142857142857,
-        "pf": 385,
-        "pa": 298
+        "winPct": 0.8,
+        "pf": 406,
+        "pa": 317
       },
       {
         "name": "Detroit Lions",
@@ -6094,11 +6094,11 @@ const NFL_STANDINGS = {
         "conference": "NFC",
         "division": "North",
         "wins": 8,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "winPct": 0.5714285714285714,
-        "pf": 337,
-        "pa": 314
+        "winPct": 0.5333333333333333,
+        "pf": 356,
+        "pa": 335
       },
       {
         "name": "Minnesota Vikings",
