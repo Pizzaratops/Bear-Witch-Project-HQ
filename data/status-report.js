@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-25T23:37:16.546Z",
+  "generatedAt": "2026-12-26T03:43:18.916Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -553,7 +553,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "JAX",
           "isStarter": false,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": 13.9,
           "last3AvgPoints": 7,
@@ -735,7 +735,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 20,
           "last3AvgPoints": 14.3,
-          "projPoints": 18.4
+          "projPoints": 18.5
         },
         {
           "name": "Rome Odunze",
@@ -757,7 +757,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 2,
-          "projPoints": 3.9
+          "projPoints": 4
         },
         {
           "name": "Ricky Pearsall",
@@ -786,7 +786,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "JAX",
           "isStarter": false,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": 13.9,
           "last3AvgPoints": 13.9,
@@ -841,11 +841,11 @@ const STATUS_REPORT_DATA = {
           "pos": "TE",
           "nfl": "LAC",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 10.8,
           "last3AvgPoints": 8,
-          "projPoints": 6.9
+          "projPoints": 7
         },
         {
           "name": "Daniel Jones",
@@ -889,7 +889,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.9,
           "last3AvgPoints": 6.6,
-          "projPoints": 8.8
+          "projPoints": 8.9
         },
         {
           "name": "Brian Robinson Jr.",
@@ -933,7 +933,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 17.5,
           "last3AvgPoints": 21.6,
-          "projPoints": 22.8
+          "projPoints": 22.7
         },
         {
           "name": "Denver Broncos",
@@ -967,7 +967,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.7,
           "last3AvgPoints": 5.8,
-          "projPoints": 10.1
+          "projPoints": 10.2
         },
         {
           "name": "Caleb Williams",
@@ -996,7 +996,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "TB",
           "isStarter": false,
-          "status": "D",
+          "status": "O",
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 15.3,
@@ -1011,7 +1011,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.4,
           "last3AvgPoints": 16.2,
-          "projPoints": 13.6
+          "projPoints": 13.7
         },
         {
           "name": "Brock Bowers",
@@ -1022,7 +1022,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 20,
           "last3AvgPoints": 14.3,
-          "projPoints": 18.4
+          "projPoints": 18.5
         },
         {
           "name": "Rome Odunze",
@@ -1187,7 +1187,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 17.5,
           "last3AvgPoints": 21.6,
-          "projPoints": 22.8
+          "projPoints": 22.7
         },
         {
           "name": "Sean Tucker",
@@ -1265,7 +1265,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 4.3,
           "last3AvgPoints": 13.2,
-          "projPoints": 14.6
+          "projPoints": 14.8
         },
         {
           "name": "Ricky Pearsall",
@@ -1320,7 +1320,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 8.6,
           "last3AvgPoints": 8.8,
-          "projPoints": 13.3
+          "projPoints": 13.2
         },
         {
           "name": "TreVeyon Henderson",
@@ -1349,8 +1349,8 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "TEN",
           "isStarter": true,
-          "status": "Q",
-          "flag": false,
+          "status": "O",
+          "flag": true,
           "lastGamePoints": 5.1,
           "last3AvgPoints": 19.7,
           "projPoints": null
@@ -1452,7 +1452,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 16.4,
           "last3AvgPoints": 21.5,
-          "projPoints": 17.3
+          "projPoints": 17.2
         },
         {
           "name": "Brenton Strange",
@@ -1470,14 +1470,14 @@ const STATUS_REPORT_DATA = {
           "pos": "TE",
           "nfl": "LV",
           "isStarter": false,
-          "status": "Q",
+          "status": "O",
           "flag": false,
           "lastGamePoints": 3.8,
           "last3AvgPoints": 4.8,
-          "projPoints": 7
+          "projPoints": null
         }
       ],
-      "flaggedCount": 0
+      "flaggedCount": 1
     },
     {
       "id": "beyaz-sleeper-1318211269970399232",
@@ -1548,7 +1548,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "JAX",
           "isStarter": true,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": 13.4,
           "last3AvgPoints": 13.7,
@@ -1559,7 +1559,7 @@ const STATUS_REPORT_DATA = {
           "pos": "QB",
           "nfl": "JAX",
           "isStarter": false,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": 2.9,
           "last3AvgPoints": 2.9,
@@ -1585,7 +1585,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.9,
           "last3AvgPoints": 8.6,
-          "projPoints": 7.4
+          "projPoints": 7.5
         },
         {
           "name": "Max Klare",
@@ -1651,7 +1651,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 8.7,
           "last3AvgPoints": 11,
-          "projPoints": 9.9
+          "projPoints": 10
         },
         {
           "name": "Hunter Henry",
@@ -1695,7 +1695,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 11.8,
           "last3AvgPoints": 11.5,
-          "projPoints": 11.7
+          "projPoints": 11.6
         },
         {
           "name": "Courtland Sutton",
@@ -1728,7 +1728,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 11.1,
           "last3AvgPoints": 7.4,
-          "projPoints": 4.7
+          "projPoints": 4.8
         },
         {
           "name": "Tutu Atwell",
@@ -1794,7 +1794,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.8,
           "last3AvgPoints": 5.8,
-          "projPoints": 14
+          "projPoints": 14.1
         },
         {
           "name": "Kayshon Boutte",
@@ -1850,7 +1850,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 2,
-          "projPoints": 3.9
+          "projPoints": 4
         },
         {
           "name": "Will Reichard",
@@ -1901,7 +1901,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "TEN",
           "isStarter": false,
-          "status": "Q",
+          "status": "O",
           "flag": false,
           "lastGamePoints": 5.1,
           "last3AvgPoints": 19.7,
@@ -1923,7 +1923,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "ARI",
           "isStarter": false,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": null,
@@ -2049,7 +2049,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 22.4,
           "last3AvgPoints": 15.3,
-          "projPoints": 12.8
+          "projPoints": 12.9
         },
         {
           "name": "Marvin Harrison Jr.",
@@ -2082,7 +2082,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.6,
           "last3AvgPoints": 8,
-          "projPoints": 12.3
+          "projPoints": 12.2
         },
         {
           "name": "Colston Loveland",
@@ -2100,7 +2100,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "ARI",
           "isStarter": false,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": null,
@@ -2122,8 +2122,8 @@ const STATUS_REPORT_DATA = {
           "pos": "TE",
           "nfl": "CAR",
           "isStarter": true,
-          "status": "Q",
-          "flag": false,
+          "status": "D",
+          "flag": true,
           "lastGamePoints": null,
           "last3AvgPoints": 10.6,
           "projPoints": 4.9
@@ -2137,7 +2137,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.5,
           "last3AvgPoints": 12.5,
-          "projPoints": 17.7
+          "projPoints": 17.8
         },
         {
           "name": "DJ Moore",
@@ -2181,10 +2181,10 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.8,
           "last3AvgPoints": 5.8,
-          "projPoints": 14
+          "projPoints": 14.1
         }
       ],
-      "flaggedCount": 0
+      "flaggedCount": 1
     },
     {
       "id": "beyaz-sleeper-1312955101303824384",
@@ -2244,8 +2244,8 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "CHI",
           "isStarter": true,
-          "status": null,
-          "flag": false,
+          "status": "O",
+          "flag": true,
           "lastGamePoints": 12.9,
           "last3AvgPoints": 12.3,
           "projPoints": 8.2
@@ -2255,7 +2255,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "ARI",
           "isStarter": false,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": null,
@@ -2266,7 +2266,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "CLE",
           "isStarter": true,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": 5.6,
           "last3AvgPoints": 13.3,
@@ -2288,7 +2288,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "SF",
           "isStarter": false,
-          "status": "Q",
+          "status": "O",
           "flag": false,
           "lastGamePoints": 15.6,
           "last3AvgPoints": 9.3,
@@ -2336,7 +2336,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 4.1,
           "last3AvgPoints": 12.5,
-          "projPoints": 20.2
+          "projPoints": 20.3
         },
         {
           "name": "Justin Herbert",
@@ -2347,7 +2347,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 22.4,
           "last3AvgPoints": 21,
-          "projPoints": 18.7
+          "projPoints": 18.8
         },
         {
           "name": "Rachaad White",
@@ -2369,7 +2369,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 11.1,
           "last3AvgPoints": 14.1,
-          "projPoints": 14.3
+          "projPoints": 14.4
         },
         {
           "name": "Zach Charbonnet",
@@ -2383,7 +2383,7 @@ const STATUS_REPORT_DATA = {
           "projPoints": null
         }
       ],
-      "flaggedCount": 0
+      "flaggedCount": 1
     },
     {
       "id": "beyaz-sleeper-1402417765519781888",
@@ -2521,7 +2521,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "CLE",
           "isStarter": true,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 10.4,
@@ -2690,7 +2690,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 12.2,
           "last3AvgPoints": 13.6,
-          "projPoints": 8.8
+          "projPoints": 8.9
         }
       ],
       "flaggedCount": 1
@@ -3716,8 +3716,8 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "SF",
           "isStarter": true,
-          "status": "Q",
-          "flag": false,
+          "status": "O",
+          "flag": true,
           "lastGamePoints": 9.5,
           "last3AvgPoints": 11.9,
           "projPoints": null
@@ -3808,7 +3808,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 12.2,
           "last3AvgPoints": 12.2,
-          "projPoints": 17
+          "projPoints": 17.1
         },
         {
           "name": "De'Von Achane",
@@ -3855,7 +3855,7 @@ const STATUS_REPORT_DATA = {
           "projPoints": 6.1
         }
       ],
-      "flaggedCount": 0
+      "flaggedCount": 1
     },
     {
       "id": "felix-sleeper-1427770891743268864",
@@ -3886,7 +3886,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 20,
           "last3AvgPoints": 14.3,
-          "projPoints": 18.4
+          "projPoints": 18.5
         },
         {
           "name": "Cam Skattebo",
@@ -3919,7 +3919,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 3.6,
           "last3AvgPoints": 9,
-          "projPoints": 12
+          "projPoints": 12.1
         },
         {
           "name": "Emmett Johnson",
@@ -3948,7 +3948,7 @@ const STATUS_REPORT_DATA = {
           "pos": "K",
           "nfl": "PIT",
           "isStarter": true,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 9,
@@ -3963,7 +3963,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 16.7,
           "last3AvgPoints": 17.5,
-          "projPoints": 14.6
+          "projPoints": 14.5
         },
         {
           "name": "Devin Singletary",
@@ -4163,7 +4163,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 23.4,
           "last3AvgPoints": 16.2,
-          "projPoints": 13.6
+          "projPoints": 13.7
         },
         {
           "name": "Ladd McConkey",
@@ -4174,7 +4174,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 4.3,
           "last3AvgPoints": 13.2,
-          "projPoints": 14.6
+          "projPoints": 14.8
         },
         {
           "name": "Kimani Vidal",
@@ -4295,7 +4295,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 28.2,
           "last3AvgPoints": 22.2,
-          "projPoints": 19.7
+          "projPoints": 19.6
         },
         {
           "name": "Isaiah Likely",
@@ -4350,7 +4350,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 24.8,
           "last3AvgPoints": 18.1,
-          "projPoints": 18.9
+          "projPoints": 19
         },
         {
           "name": "Jalen Nailor",
