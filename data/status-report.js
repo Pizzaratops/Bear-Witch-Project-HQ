@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-27T01:05:40.751Z",
+  "generatedAt": "2026-12-27T07:56:40.809Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -856,7 +856,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": null,
-          "projPoints": 10.5
+          "projPoints": 10.4
         },
         {
           "name": "David Montgomery",
@@ -922,7 +922,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 0.4,
           "last3AvgPoints": 0.9,
-          "projPoints": 0.5
+          "projPoints": 0.4
         },
         {
           "name": "Jaxon Smith-Njigba",
@@ -1132,7 +1132,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.4,
           "last3AvgPoints": 11,
-          "projPoints": 14.1
+          "projPoints": 14
         },
         {
           "name": "Josh Jacobs",
@@ -1198,7 +1198,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 21.3,
           "last3AvgPoints": 11.9,
-          "projPoints": 16.8
+          "projPoints": 16.9
         },
         {
           "name": "Houston Texans",
@@ -1463,7 +1463,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 4,
           "last3AvgPoints": 4,
-          "projPoints": 10.6
+          "projPoints": 10.5
         },
         {
           "name": "Michael Mayer",
@@ -1805,7 +1805,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.8,
           "last3AvgPoints": 5.8,
-          "projPoints": 14
+          "projPoints": 13.9
         },
         {
           "name": "Kayshon Boutte",
@@ -2192,7 +2192,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.8,
           "last3AvgPoints": 5.8,
-          "projPoints": 14
+          "projPoints": 13.9
         }
       ],
       "flaggedCount": 1
@@ -2281,7 +2281,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.6,
           "last3AvgPoints": 13.3,
-          "projPoints": 12.1
+          "projPoints": 12.2
         },
         {
           "name": "Keenan Allen",
@@ -2347,7 +2347,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 4.1,
           "last3AvgPoints": 12.5,
-          "projPoints": 20.3
+          "projPoints": 20.2
         },
         {
           "name": "Justin Herbert",
@@ -2569,7 +2569,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.6,
           "last3AvgPoints": 2.9,
-          "projPoints": 10.6
+          "projPoints": 10.8
         },
         {
           "name": "Eli Stowers",
@@ -2679,7 +2679,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 21.3,
           "last3AvgPoints": 11.9,
-          "projPoints": 16.8
+          "projPoints": 16.9
         },
         {
           "name": "Keaton Mitchell",
@@ -3753,7 +3753,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.4,
           "last3AvgPoints": 5,
-          "projPoints": 4.3
+          "projPoints": 4.4
         },
         {
           "name": "Colby Parkinson",
@@ -3786,7 +3786,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 14.4,
           "last3AvgPoints": 14.2,
-          "projPoints": 12.7
+          "projPoints": 12.8
         },
         {
           "name": "Tommy Tremble",
@@ -3952,7 +3952,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 2.6,
           "last3AvgPoints": 2.9,
-          "projPoints": 10.6
+          "projPoints": 10.8
         },
         {
           "name": "Chris Boswell",
@@ -4096,7 +4096,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 12,
           "last3AvgPoints": 7.7,
-          "projPoints": 10.7
+          "projPoints": 10.6
         },
         {
           "name": "Baltimore Ravens",
