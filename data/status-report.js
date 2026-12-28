@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-28T08:58:42.437Z",
+  "generatedAt": "2026-12-28T20:26:51.651Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -1033,7 +1033,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.1,
           "last3AvgPoints": 7.7,
-          "projPoints": 9.3
+          "projPoints": 9.2
         },
         {
           "name": "Cam Skattebo",
@@ -2591,7 +2591,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.6,
           "last3AvgPoints": 15.9,
-          "projPoints": 18.3
+          "projPoints": 18.4
         },
         {
           "name": "Chris Godwin Jr.",
@@ -4018,7 +4018,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 30.2,
           "last3AvgPoints": 26.9,
-          "projPoints": 27.4
+          "projPoints": 27.5
         },
         {
           "name": "Tank Bigsby",
@@ -4196,7 +4196,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.1,
           "last3AvgPoints": 7.7,
-          "projPoints": 9.3
+          "projPoints": 9.2
         },
         {
           "name": "Tory Horton",
