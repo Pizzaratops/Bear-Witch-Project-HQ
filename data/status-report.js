@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-28T20:26:51.651Z",
+  "generatedAt": "2026-12-29T04:03:43.105Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -155,7 +155,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "DET",
           "isStarter": false,
-          "status": "Q",
+          "status": "O",
           "flag": false,
           "lastGamePoints": 0,
           "last3AvgPoints": 4.4,
@@ -244,7 +244,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "CIN",
           "isStarter": false,
-          "status": "O",
+          "status": null,
           "flag": false,
           "lastGamePoints": 11.1,
           "last3AvgPoints": 14.1,
@@ -476,7 +476,7 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "CIN",
           "isStarter": false,
-          "status": "O",
+          "status": null,
           "flag": false,
           "lastGamePoints": 21,
           "last3AvgPoints": 11.8,
@@ -742,7 +742,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "JAX",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 2,
@@ -1724,7 +1724,7 @@ const STATUS_REPORT_DATA = {
           "pos": "TE",
           "nfl": "LAR",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 11.1,
           "last3AvgPoints": 7.4,
@@ -1857,7 +1857,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "JAX",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 2,
@@ -1978,11 +1978,11 @@ const STATUS_REPORT_DATA = {
           "pos": "RB",
           "nfl": "DET",
           "isStarter": false,
-          "status": "Q",
+          "status": "O",
           "flag": false,
           "lastGamePoints": null,
           "last3AvgPoints": 8.7,
-          "projPoints": 1.6
+          "projPoints": null
         },
         {
           "name": "Tucker Kraft",
@@ -2111,7 +2111,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "JAX",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 3.5,
           "last3AvgPoints": 4.5,
@@ -2166,11 +2166,11 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "DET",
           "isStarter": true,
-          "status": "Q",
+          "status": null,
           "flag": false,
           "lastGamePoints": 4.9,
           "last3AvgPoints": 11.4,
-          "projPoints": 15.2
+          "projPoints": 15
         },
         {
           "name": "Parker Washington",
@@ -2332,7 +2332,7 @@ const STATUS_REPORT_DATA = {
           "pos": "WR",
           "nfl": "DAL",
           "isStarter": true,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 4.1,
           "last3AvgPoints": 12.5,
@@ -2591,7 +2591,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 6.6,
           "last3AvgPoints": 15.9,
-          "projPoints": 18.4
+          "projPoints": 18.5
         },
         {
           "name": "Chris Godwin Jr.",
@@ -3749,7 +3749,7 @@ const STATUS_REPORT_DATA = {
           "pos": "TE",
           "nfl": "LAR",
           "isStarter": false,
-          "status": null,
+          "status": "Q",
           "flag": false,
           "lastGamePoints": 15.1,
           "last3AvgPoints": 10.1,
@@ -3804,8 +3804,8 @@ const STATUS_REPORT_DATA = {
           "pos": "QB",
           "nfl": "MIA",
           "isStarter": true,
-          "status": null,
-          "flag": false,
+          "status": "O",
+          "flag": true,
           "lastGamePoints": 12.2,
           "last3AvgPoints": 12.2,
           "projPoints": 17.3
@@ -3855,7 +3855,7 @@ const STATUS_REPORT_DATA = {
           "projPoints": 6
         }
       ],
-      "flaggedCount": 1
+      "flaggedCount": 2
     },
     {
       "id": "felix-sleeper-1427770891743268864",
@@ -4339,7 +4339,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.8,
           "last3AvgPoints": 16.2,
-          "projPoints": 14.1
+          "projPoints": 14.2
         },
         {
           "name": "Kenneth Walker III",
