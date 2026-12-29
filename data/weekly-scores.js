@@ -3,7 +3,7 @@
 // ============================================================
 //  AUTO-GENERIERT von scripts/sync-espn-weekly-scores.js über die
 //  GitHub Action ".github/workflows/sync-espn-weekly-scores.yml".
-//  Zuletzt synchronisiert: 2026-12-29T02:45:11.906Z
+//  Zuletzt synchronisiert: 2026-12-29T15:39:41.708Z
 //
 //  teamId hier ist bereits unsere eigene Team-ID aus data/teams.js
 //  (uebersetzt beim Sync per Namensabgleich, wie in
@@ -1120,6 +1120,80 @@ const WEEKLY_SCORES = {
     "points": 61.8,
     "opponentId": "lion-cereals",
     "opponentPoints": 125.74
+   }
+  ],
+  "16": [
+   {
+    "teamId": "beastmode",
+    "points": 109.84,
+    "opponentId": "angry-ducks",
+    "opponentPoints": 117.44
+   },
+   {
+    "teamId": "angry-ducks",
+    "points": 117.44,
+    "opponentId": "beastmode",
+    "opponentPoints": 109.84
+   },
+   {
+    "teamId": "team-beermode",
+    "points": 132.04,
+    "opponentId": "running-bisons",
+    "opponentPoints": 100.18
+   },
+   {
+    "teamId": "running-bisons",
+    "points": 100.18,
+    "opponentId": "team-beermode",
+    "opponentPoints": 132.04
+   },
+   {
+    "teamId": "charged-up",
+    "points": 137.3,
+    "opponentId": "the-lamartrix",
+    "opponentPoints": 88.48
+   },
+   {
+    "teamId": "the-lamartrix",
+    "points": 88.48,
+    "opponentId": "charged-up",
+    "opponentPoints": 137.3
+   },
+   {
+    "teamId": "fred-bulls",
+    "points": 88.1,
+    "opponentId": "vice-city-crackheads",
+    "opponentPoints": 74.34
+   },
+   {
+    "teamId": "vice-city-crackheads",
+    "points": 74.34,
+    "opponentId": "fred-bulls",
+    "opponentPoints": 88.1
+   },
+   {
+    "teamId": "london-nopunts",
+    "points": 93.68,
+    "opponentId": "lion-cereals",
+    "opponentPoints": 106.04
+   },
+   {
+    "teamId": "lion-cereals",
+    "points": 106.04,
+    "opponentId": "london-nopunts",
+    "opponentPoints": 93.68
+   },
+   {
+    "teamId": "burrowhead-dancers",
+    "points": 89.06,
+    "opponentId": "bear-witch-project",
+    "opponentPoints": 60
+   },
+   {
+    "teamId": "bear-witch-project",
+    "points": 60,
+    "opponentId": "burrowhead-dancers",
+    "opponentPoints": 89.06
    }
   ]
  }
