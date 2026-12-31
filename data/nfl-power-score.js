@@ -4,7 +4,7 @@
 //  AUTO-GENERIERT von scripts/sync-nfl-power-score.js über die GitHub
 //  Action ".github/workflows/sync-nfl-power-score.yml". Nicht von Hand
 //  editieren — Änderungen werden beim nächsten Sync überschrieben.
-//  Zuletzt synchronisiert: 2026-12-31T00:57:58.612Z
+//  Zuletzt synchronisiert: 2026-12-31T14:58:28.569Z
 //
 //  6 Kategorien, datengestützt ausgewählt (siehe Kommentar oben im
 //  Script für die Korrelationsanalyse gegen echte Season-Siege
@@ -3896,7 +3896,7 @@ const NFL_POWER_SCORE = {
           {
             "abbr": "NYJ",
             "values": {
-              "passOffEpa": 0.122,
+              "passOffEpa": 0.123,
               "turnoverDiff": 0.75,
               "passDefEpa": 0.065,
               "rushDefEpa": -0.09,
@@ -8661,7 +8661,7 @@ const NFL_POWER_SCORE = {
               "passOffEpa": 0.117,
               "turnoverDiff": 1,
               "passDefEpa": 0.245,
-              "rushDefEpa": -0.335,
+              "rushDefEpa": -0.334,
               "pointsFor": 17,
               "pointsAgainst": 20
             },
@@ -12714,7 +12714,7 @@ const NFL_POWER_SCORE = {
           {
             "abbr": "CIN",
             "values": {
-              "passOffEpa": 0.253,
+              "passOffEpa": 0.252,
               "turnoverDiff": 0.2,
               "passDefEpa": 0.002,
               "rushDefEpa": 0.045,
@@ -15744,7 +15744,7 @@ const NFL_POWER_SCORE = {
             "values": {
               "passOffEpa": 0.053,
               "turnoverDiff": -0.08,
-              "passDefEpa": -0.088,
+              "passDefEpa": -0.089,
               "rushDefEpa": -0.069,
               "pointsFor": 23,
               "pointsAgainst": 17.08
@@ -18329,7 +18329,7 @@ const NFL_POWER_SCORE = {
           {
             "abbr": "NYJ",
             "values": {
-              "passOffEpa": 0.437,
+              "passOffEpa": 0.438,
               "turnoverDiff": 0,
               "passDefEpa": -0.043,
               "rushDefEpa": -0.393,
@@ -18806,7 +18806,7 @@ const NFL_POWER_SCORE = {
             "values": {
               "passOffEpa": -0.043,
               "turnoverDiff": 0,
-              "passDefEpa": 0.437,
+              "passDefEpa": 0.438,
               "rushDefEpa": -0.213,
               "pointsFor": 14,
               "pointsAgainst": 35
@@ -19235,7 +19235,7 @@ const NFL_POWER_SCORE = {
               "passOffEpa": 19,
               "turnoverDiff": 17,
               "passDefEpa": 18,
-              "rushDefEpa": 16,
+              "rushDefEpa": 17,
               "pointsFor": 21,
               "pointsAgainst": 20
             },
@@ -19447,7 +19447,7 @@ const NFL_POWER_SCORE = {
               "passOffEpa": -0.093,
               "turnoverDiff": -0.67,
               "passDefEpa": 0.22,
-              "rushDefEpa": -0.026,
+              "rushDefEpa": -0.027,
               "pointsFor": 18.47,
               "pointsAgainst": 30.93
             },
@@ -19455,7 +19455,7 @@ const NFL_POWER_SCORE = {
               "passOffEpa": 26,
               "turnoverDiff": 30,
               "passDefEpa": 32,
-              "rushDefEpa": 17,
+              "rushDefEpa": 16,
               "pointsFor": 28,
               "pointsAgainst": 32
             },
