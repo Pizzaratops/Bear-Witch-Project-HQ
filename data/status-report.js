@@ -7,7 +7,7 @@
 // ============================================================
 
 const STATUS_REPORT_DATA = {
-  "generatedAt": "2026-12-31T00:43:33.364Z",
+  "generatedAt": "2026-12-31T08:44:58.677Z",
   "leagues": [
     {
       "id": "beyaz-espn-91260355",
@@ -779,7 +779,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 11.5,
           "last3AvgPoints": 13.1,
-          "projPoints": 12.4
+          "projPoints": 12.5
         },
         {
           "name": "Tory Horton",
@@ -1110,7 +1110,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7.4,
           "last3AvgPoints": 8.8,
-          "projPoints": 6.1
+          "projPoints": 6
         },
         {
           "name": "Derrick Henry",
@@ -1452,7 +1452,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7.5,
           "last3AvgPoints": 5.8,
-          "projPoints": 9.1
+          "projPoints": 9
         },
         {
           "name": "Michael Mayer",
@@ -1618,7 +1618,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 5.4,
           "last3AvgPoints": 6.8,
-          "projPoints": 4.6
+          "projPoints": 4.5
         },
         {
           "name": "Sam Roush",
@@ -1673,7 +1673,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 9.9,
           "last3AvgPoints": 6,
-          "projPoints": 6.2
+          "projPoints": 6.1
         },
         {
           "name": "Cooper Kupp",
@@ -1794,7 +1794,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 0.9,
           "last3AvgPoints": 3.4,
-          "projPoints": 12.1
+          "projPoints": 12
         },
         {
           "name": "Kayshon Boutte",
@@ -1938,7 +1938,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 21.3,
           "last3AvgPoints": 18,
-          "projPoints": 10.9
+          "projPoints": 10.8
         },
         {
           "name": "Ted Hurst III",
@@ -2181,7 +2181,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 0.9,
           "last3AvgPoints": 3.4,
-          "projPoints": 12.1
+          "projPoints": 12
         }
       ],
       "flaggedCount": 0
@@ -2281,7 +2281,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 14.9,
           "last3AvgPoints": 8,
-          "projPoints": 10.6
+          "projPoints": 10.5
         },
         {
           "name": "Mike Evans",
@@ -2358,7 +2358,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 3.2,
           "last3AvgPoints": 4,
-          "projPoints": 4.5
+          "projPoints": 4.4
         },
         {
           "name": "Chase Brown",
@@ -2635,7 +2635,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7.4,
           "last3AvgPoints": 13.7,
-          "projPoints": 12.4
+          "projPoints": 12.3
         },
         {
           "name": "Rhamondre Stevenson",
@@ -3610,7 +3610,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 7,
           "last3AvgPoints": 9.2,
-          "projPoints": 6.4
+          "projPoints": 6.3
         },
         {
           "name": "Jaylin Noel",
@@ -4018,7 +4018,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 13.7,
           "last3AvgPoints": 5.2,
-          "projPoints": 6.8
+          "projPoints": 6.9
         },
         {
           "name": "De'Von Achane",
@@ -4284,7 +4284,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 9.7,
           "last3AvgPoints": 17.2,
-          "projPoints": 21.4
+          "projPoints": 21.5
         },
         {
           "name": "Isaiah Likely",
@@ -4306,7 +4306,7 @@ const STATUS_REPORT_DATA = {
           "flag": false,
           "lastGamePoints": 3.2,
           "last3AvgPoints": 4,
-          "projPoints": 4.5
+          "projPoints": 4.4
         },
         {
           "name": "Chris Olave",
