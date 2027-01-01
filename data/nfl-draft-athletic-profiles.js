@@ -57825,7 +57825,7 @@ const NFL_DRAFT_ATHLETIC_PROFILES = {
       "draftYear": 2023,
       "draftRound": 7,
       "draftPick": 220,
-      "heightIn": 80,
+      "heightIn": 79,
       "weightLb": 251,
       "ras": {
         "overall": 8.66,
