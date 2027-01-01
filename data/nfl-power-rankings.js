@@ -5,7 +5,7 @@
 //  GitHub Action ".github/workflows/sync-espn-nfl-standings.yml".
 //  Nicht von Hand editieren — Änderungen werden beim nächsten Sync
 //  überschrieben.
-//  Zuletzt synchronisiert: 2027-01-01T01:00:33.050Z
+//  Zuletzt synchronisiert: 2027-01-01T15:29:03.233Z
 //
 //  Quelle: nflverse/nfldata (GitHub-gehostet, MIT-lizenziert), NICHT
 //  ESPN -- ESPNs öffentliche Sport-API blockt GitHub-Actions-Server
@@ -6208,6 +6208,392 @@ const NFL_STANDINGS = {
         "pf": 359,
         "pa": 245
       }
+    ],
+    "17": [
+      {
+        "name": "Buffalo Bills",
+        "abbr": "BUF",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 13,
+        "losses": 2,
+        "ties": 0,
+        "winPct": 0.8666666666666667,
+        "pf": 448,
+        "pa": 329
+      },
+      {
+        "name": "Miami Dolphins",
+        "abbr": "MIA",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 1,
+        "losses": 14,
+        "ties": 0,
+        "winPct": 0.06666666666666667,
+        "pf": 229,
+        "pa": 393
+      },
+      {
+        "name": "New England Patriots",
+        "abbr": "NE",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 8,
+        "losses": 7,
+        "ties": 0,
+        "winPct": 0.5333333333333333,
+        "pf": 314,
+        "pa": 340
+      },
+      {
+        "name": "New York Jets",
+        "abbr": "NYJ",
+        "conference": "AFC",
+        "division": "East",
+        "wins": 6,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.4,
+        "pf": 335,
+        "pa": 328
+      },
+      {
+        "name": "Baltimore Ravens",
+        "abbr": "BAL",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 5,
+        "losses": 10,
+        "ties": 1,
+        "winPct": 0.34375,
+        "pf": 363,
+        "pa": 423
+      },
+      {
+        "name": "Cincinnati Bengals",
+        "abbr": "CIN",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 11,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.6875,
+        "pf": 455,
+        "pa": 369
+      },
+      {
+        "name": "Cleveland Browns",
+        "abbr": "CLE",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 8,
+        "losses": 7,
+        "ties": 0,
+        "winPct": 0.5333333333333333,
+        "pf": 288,
+        "pa": 303
+      },
+      {
+        "name": "Pittsburgh Steelers",
+        "abbr": "PIT",
+        "conference": "AFC",
+        "division": "North",
+        "wins": 8,
+        "losses": 6,
+        "ties": 1,
+        "winPct": 0.5666666666666667,
+        "pf": 282,
+        "pa": 272
+      },
+      {
+        "name": "Houston Texans",
+        "abbr": "HOU",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 6,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.4,
+        "pf": 341,
+        "pa": 309
+      },
+      {
+        "name": "Indianapolis Colts",
+        "abbr": "IND",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 4,
+        "losses": 11,
+        "ties": 0,
+        "winPct": 0.26666666666666666,
+        "pf": 305,
+        "pa": 392
+      },
+      {
+        "name": "Jacksonville Jaguars",
+        "abbr": "JAX",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 11,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.7333333333333333,
+        "pf": 406,
+        "pa": 257
+      },
+      {
+        "name": "Tennessee Titans",
+        "abbr": "TEN",
+        "conference": "AFC",
+        "division": "South",
+        "wins": 3,
+        "losses": 12,
+        "ties": 0,
+        "winPct": 0.2,
+        "pf": 298,
+        "pa": 408
+      },
+      {
+        "name": "Denver Broncos",
+        "abbr": "DEN",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 11,
+        "losses": 4,
+        "ties": 0,
+        "winPct": 0.7333333333333333,
+        "pf": 357,
+        "pa": 323
+      },
+      {
+        "name": "Kansas City Chiefs",
+        "abbr": "KC",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 10,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.6666666666666666,
+        "pf": 358,
+        "pa": 248
+      },
+      {
+        "name": "Las Vegas Raiders",
+        "abbr": "LV",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 6,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.4,
+        "pf": 355,
+        "pa": 422
+      },
+      {
+        "name": "Los Angeles Chargers",
+        "abbr": "LAC",
+        "conference": "AFC",
+        "division": "West",
+        "wins": 3,
+        "losses": 12,
+        "ties": 0,
+        "winPct": 0.2,
+        "pf": 274,
+        "pa": 390
+      },
+      {
+        "name": "Dallas Cowboys",
+        "abbr": "DAL",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 5,
+        "losses": 10,
+        "ties": 0,
+        "winPct": 0.3333333333333333,
+        "pf": 432,
+        "pa": 447
+      },
+      {
+        "name": "New York Giants",
+        "abbr": "NYG",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 8,
+        "losses": 6,
+        "ties": 1,
+        "winPct": 0.5666666666666667,
+        "pf": 324,
+        "pa": 345
+      },
+      {
+        "name": "Philadelphia Eagles",
+        "abbr": "PHI",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 4,
+        "losses": 11,
+        "ties": 0,
+        "winPct": 0.26666666666666666,
+        "pf": 274,
+        "pa": 383
+      },
+      {
+        "name": "Washington Commanders",
+        "abbr": "WSH",
+        "conference": "NFC",
+        "division": "East",
+        "wins": 7,
+        "losses": 7,
+        "ties": 1,
+        "winPct": 0.5,
+        "pf": 325,
+        "pa": 338
+      },
+      {
+        "name": "Chicago Bears",
+        "abbr": "CHI",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 12,
+        "losses": 3,
+        "ties": 0,
+        "winPct": 0.8,
+        "pf": 406,
+        "pa": 317
+      },
+      {
+        "name": "Detroit Lions",
+        "abbr": "DET",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 12,
+        "losses": 3,
+        "ties": 0,
+        "winPct": 0.8,
+        "pf": 418,
+        "pa": 329
+      },
+      {
+        "name": "Green Bay Packers",
+        "abbr": "GB",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 8,
+        "losses": 7,
+        "ties": 0,
+        "winPct": 0.5333333333333333,
+        "pf": 356,
+        "pa": 335
+      },
+      {
+        "name": "Minnesota Vikings",
+        "abbr": "MIN",
+        "conference": "NFC",
+        "division": "North",
+        "wins": 10,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.6666666666666666,
+        "pf": 288,
+        "pa": 245
+      },
+      {
+        "name": "Atlanta Falcons",
+        "abbr": "ATL",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 4,
+        "losses": 11,
+        "ties": 0,
+        "winPct": 0.26666666666666666,
+        "pf": 271,
+        "pa": 380
+      },
+      {
+        "name": "Carolina Panthers",
+        "abbr": "CAR",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 9,
+        "losses": 6,
+        "ties": 0,
+        "winPct": 0.6,
+        "pf": 422,
+        "pa": 380
+      },
+      {
+        "name": "New Orleans Saints",
+        "abbr": "NO",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 5,
+        "losses": 10,
+        "ties": 0,
+        "winPct": 0.3333333333333333,
+        "pf": 352,
+        "pa": 397
+      },
+      {
+        "name": "Tampa Bay Buccaneers",
+        "abbr": "TB",
+        "conference": "NFC",
+        "division": "South",
+        "wins": 6,
+        "losses": 9,
+        "ties": 0,
+        "winPct": 0.4,
+        "pf": 342,
+        "pa": 332
+      },
+      {
+        "name": "Arizona Cardinals",
+        "abbr": "ARI",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 4,
+        "losses": 11,
+        "ties": 0,
+        "winPct": 0.26666666666666666,
+        "pf": 277,
+        "pa": 464
+      },
+      {
+        "name": "Los Angeles Rams",
+        "abbr": "LAR",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 8,
+        "losses": 7,
+        "ties": 0,
+        "winPct": 0.5333333333333333,
+        "pf": 339,
+        "pa": 287
+      },
+      {
+        "name": "San Francisco 49ers",
+        "abbr": "SF",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 13,
+        "losses": 2,
+        "ties": 0,
+        "winPct": 0.8666666666666667,
+        "pf": 436,
+        "pa": 299
+      },
+      {
+        "name": "Seattle Seahawks",
+        "abbr": "SEA",
+        "conference": "NFC",
+        "division": "West",
+        "wins": 10,
+        "losses": 5,
+        "ties": 0,
+        "winPct": 0.6666666666666666,
+        "pf": 359,
+        "pa": 245
+      }
     ]
   }
 };
@@ -6898,7 +7284,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "BUF",
         "off": 0.17126173213649257,
-        "def": 0.09276795163845684,
+        "def": 0.09276795163845682,
         "offRank": 2,
         "defRank": 29
       },
@@ -6911,7 +7297,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": -0.041289077911491424,
+        "off": -0.041289077911491466,
         "def": 0.006021021923799407,
         "offRank": 24,
         "defRank": 12
@@ -7137,7 +7523,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.04086117955271429,
+        "off": 0.04086117955271426,
         "def": 0.01675678791171505,
         "offRank": 11,
         "defRank": 17
@@ -7179,7 +7565,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.004814805094745102,
+        "off": 0.004814805094745066,
         "def": -0.03423059749901681,
         "offRank": 14,
         "defRank": 8
@@ -7201,7 +7587,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TEN",
         "off": -0.1017122163085061,
-        "def": 0.05551490694587676,
+        "def": 0.05551490694587673,
         "offRank": 31,
         "defRank": 25
       },
@@ -7235,7 +7621,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DAL",
-        "off": 0.12393545635862384,
+        "off": 0.12393545635862388,
         "def": 0.16392780098569856,
         "offRank": 7,
         "defRank": 32
@@ -7313,7 +7699,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.06339400674180913,
-        "def": -0.04913821272924851,
+        "def": -0.049138212729248475,
         "offRank": 28,
         "defRank": 5
       },
@@ -7363,7 +7749,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.04999515719949827,
+        "off": 0.04999515719949825,
         "def": 0.00466173458352319,
         "offRank": 11,
         "defRank": 18
@@ -7405,7 +7791,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.03684496775995766,
+        "off": 0.03684496775995763,
         "def": 0.0037154069941786505,
         "offRank": 12,
         "defRank": 17
@@ -7427,7 +7813,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TEN",
         "off": -0.10291652490096596,
-        "def": 0.02962590564873379,
+        "def": 0.029625905648733762,
         "offRank": 30,
         "defRank": 22
       },
@@ -7461,7 +7847,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DAL",
-        "off": 0.08173552063483043,
+        "off": 0.08173552063483046,
         "def": 0.13807565198499208,
         "offRank": 8,
         "defRank": 32
@@ -7539,7 +7925,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.10307410791994384,
-        "def": -0.0664196518615589,
+        "def": -0.06641965186155889,
         "offRank": 31,
         "defRank": 4
       },
@@ -7589,7 +7975,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.06444473421079783,
+        "off": 0.06444473421079781,
         "def": 0.026252946425245317,
         "offRank": 10,
         "defRank": 18
@@ -7631,7 +8017,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.031116595183179958,
+        "off": 0.03111659518317993,
         "def": 0.03567037518388548,
         "offRank": 13,
         "defRank": 19
@@ -7653,7 +8039,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TEN",
         "off": -0.07944529901622646,
-        "def": 0.051475243293950465,
+        "def": 0.051475243293950444,
         "offRank": 31,
         "defRank": 23
       },
@@ -7674,7 +8060,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "LV",
         "off": 0.016596747242158275,
-        "def": 0.08614267575354428,
+        "def": 0.08614267575354426,
         "offRank": 14,
         "defRank": 27
       },
@@ -7687,7 +8073,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DAL",
-        "off": 0.11140969819581874,
+        "off": 0.11140969819581877,
         "def": 0.11610769906168857,
         "offRank": 5,
         "defRank": 31
@@ -7765,7 +8151,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.06070398306767635,
-        "def": -0.08457282047510606,
+        "def": -0.08457282047510602,
         "offRank": 28,
         "defRank": 3
       },
@@ -7815,7 +8201,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.07366194572870666,
+        "off": 0.07366194572870664,
         "def": 0.017851112991323557,
         "offRank": 8,
         "defRank": 17
@@ -7857,7 +8243,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.031116595183179958,
+        "off": 0.03111659518317993,
         "def": 0.03567037518388548,
         "offRank": 14,
         "defRank": 19
@@ -7879,21 +8265,21 @@ const NFL_OFFDEF = {
       {
         "abbr": "TEN",
         "off": -0.04441369954977185,
-        "def": 0.06508033045376052,
+        "def": 0.06508033045376051,
         "offRank": 25,
         "defRank": 25
       },
       {
         "abbr": "DEN",
-        "off": -0.01253630020725719,
-        "def": -0.0029728176517035848,
+        "off": -0.012536300207257187,
+        "def": -0.0029728176517035882,
         "offRank": 21,
         "defRank": 12
       },
       {
         "abbr": "KC",
         "off": 0.1015064774023826,
-        "def": -0.020441787243897513,
+        "def": -0.02044178724389751,
         "offRank": 6,
         "defRank": 8
       },
@@ -7913,7 +8299,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DAL",
-        "off": 0.09000691942710062,
+        "off": 0.09000691942710065,
         "def": 0.11684786364139466,
         "offRank": 7,
         "defRank": 32
@@ -7991,7 +8377,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.07304118162470709,
-        "def": -0.1235362823882712,
+        "def": -0.12353628238827118,
         "offRank": 29,
         "defRank": 2
       },
@@ -8041,7 +8427,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.06370579555675031,
+        "off": 0.0637057955567503,
         "def": 0.04526009800937953,
         "offRank": 9,
         "defRank": 21
@@ -8083,7 +8469,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.057115753919528875,
+        "off": 0.05711575391952886,
         "def": 0.010726179155680908,
         "offRank": 10,
         "defRank": 15
@@ -8105,14 +8491,14 @@ const NFL_OFFDEF = {
       {
         "abbr": "TEN",
         "off": -0.04441369954977185,
-        "def": 0.06508033045376052,
+        "def": 0.06508033045376051,
         "offRank": 25,
         "defRank": 24
       },
       {
         "abbr": "DEN",
-        "off": -0.006425822142689033,
-        "def": 0.008368003338453934,
+        "off": -0.006425822142689031,
+        "def": 0.00836800333845393,
         "offRank": 20,
         "defRank": 14
       },
@@ -8139,7 +8525,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DAL",
-        "off": 0.09886450816700061,
+        "off": 0.09886450816700064,
         "def": 0.08854223386344073,
         "offRank": 6,
         "defRank": 30
@@ -8217,7 +8603,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.08490607121418658,
-        "def": -0.12532338024367837,
+        "def": -0.12532338024367834,
         "offRank": 28,
         "defRank": 1
       },
@@ -8267,7 +8653,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.03655137162902532,
+        "off": 0.03655137162902531,
         "def": 0.06857780057625534,
         "offRank": 10,
         "defRank": 27
@@ -8309,7 +8695,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.0439467914543515,
+        "off": 0.043946791454351486,
         "def": 0.005299737570729751,
         "offRank": 9,
         "defRank": 13
@@ -8331,14 +8717,14 @@ const NFL_OFFDEF = {
       {
         "abbr": "TEN",
         "off": -0.04315439687190584,
-        "def": 0.082523072103719,
+        "def": 0.08252307210371898,
         "offRank": 23,
         "defRank": 29
       },
       {
         "abbr": "DEN",
-        "off": -0.006425822142689033,
-        "def": 0.008368003338453934,
+        "off": -0.006425822142689031,
+        "def": 0.00836800333845393,
         "offRank": 18,
         "defRank": 15
       },
@@ -8365,7 +8751,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DAL",
-        "off": 0.10879358486062621,
+        "off": 0.10879358486062624,
         "def": 0.12711182120236678,
         "offRank": 7,
         "defRank": 32
@@ -8443,7 +8829,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.08490607121418658,
-        "def": -0.12532338024367837,
+        "def": -0.12532338024367834,
         "offRank": 28,
         "defRank": 1
       },
@@ -8493,7 +8879,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.03655137162902532,
+        "off": 0.03655137162902531,
         "def": 0.06857780057625534,
         "offRank": 10,
         "defRank": 27
@@ -8535,7 +8921,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.04152084278656951,
+        "off": 0.0415208427865695,
         "def": -0.019862655952025684,
         "offRank": 9,
         "defRank": 11
@@ -8563,8 +8949,8 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DEN",
-        "off": 0.0015708235969765331,
-        "def": 0.005460867535454615,
+        "off": 0.0015708235969765347,
+        "def": 0.005460867535454612,
         "offRank": 18,
         "defRank": 15
       },
@@ -8669,7 +9055,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.06984479619294272,
-        "def": -0.08605428052821522,
+        "def": -0.08605428052821519,
         "offRank": 27,
         "defRank": 3
       },
@@ -8719,7 +9105,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.045026948029354946,
+        "off": 0.04502694802935493,
         "def": 0.03440024776950351,
         "offRank": 10,
         "defRank": 21
@@ -8761,7 +9147,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.03973294759289382,
+        "off": 0.03973294759289381,
         "def": -0.01403428513175299,
         "offRank": 12,
         "defRank": 11
@@ -8789,8 +9175,8 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DEN",
-        "off": -0.033417754811830805,
-        "def": -0.005304159466540395,
+        "off": -0.0334177548118308,
+        "def": -0.005304159466540397,
         "offRank": 21,
         "defRank": 15
       },
@@ -8895,7 +9281,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.05957926317523095,
-        "def": -0.05165289278392366,
+        "def": -0.05165289278392364,
         "offRank": 25,
         "defRank": 6
       },
@@ -8932,7 +9318,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "BUF",
         "off": 0.1079542318618639,
-        "def": -0.02045944773958632,
+        "def": -0.02045944773958634,
         "offRank": 5,
         "defRank": 11
       },
@@ -8945,7 +9331,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.0441781736974159,
+        "off": 0.044178173697415876,
         "def": 0.037234428640307904,
         "offRank": 10,
         "defRank": 20
@@ -8987,7 +9373,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "HOU",
-        "off": 0.03872553644247546,
+        "off": 0.03872553644247544,
         "def": -0.005880479457705517,
         "offRank": 12,
         "defRank": 13
@@ -9015,8 +9401,8 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DEN",
-        "off": -0.007867665761997655,
-        "def": -0.012647435617685061,
+        "off": -0.00786766576199765,
+        "def": -0.012647435617685063,
         "offRank": 20,
         "defRank": 12
       },
@@ -9036,7 +9422,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "LAC",
-        "off": -0.13994632041099292,
+        "off": -0.13994632041099295,
         "def": 0.05287695230475133,
         "offRank": 32,
         "defRank": 26
@@ -9121,7 +9507,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.045089151674403465,
-        "def": -0.05219920400611667,
+        "def": -0.05219920400611666,
         "offRank": 25,
         "defRank": 6
       },
@@ -9158,7 +9544,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "BUF",
         "off": 0.11965031055663955,
-        "def": 0.0038200780775832855,
+        "def": 0.0038200780775832716,
         "offRank": 3,
         "defRank": 14
       },
@@ -9171,7 +9557,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.02027949210155587,
+        "off": 0.020279492101555847,
         "def": 0.019935926917558664,
         "offRank": 14,
         "defRank": 17
@@ -9207,13 +9593,13 @@ const NFL_OFFDEF = {
       {
         "abbr": "PIT",
         "off": -0.04607763572515047,
-        "def": -0.040709315166839316,
+        "def": -0.0407093151668393,
         "offRank": 25,
         "defRank": 6
       },
       {
         "abbr": "HOU",
-        "off": 0.032052317613328316,
+        "off": 0.0320523176133283,
         "def": 0.001981064738569518,
         "offRank": 12,
         "defRank": 13
@@ -9227,7 +9613,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "JAX",
-        "off": 0.08582526627276085,
+        "off": 0.08582526627276087,
         "def": -0.1028811307724348,
         "offRank": 7,
         "defRank": 1
@@ -9241,8 +9627,8 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DEN",
-        "off": -0.007652280802272675,
-        "def": -0.021422251195849323,
+        "off": -0.007652280802272671,
+        "def": -0.021422251195849326,
         "offRank": 21,
         "defRank": 9
       },
@@ -9262,7 +9648,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "LAC",
-        "off": -0.1105419205419714,
+        "off": -0.11054192054197143,
         "def": 0.04083610916603461,
         "offRank": 32,
         "defRank": 21
@@ -9347,7 +9733,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.03025894756796591,
-        "def": -0.03512077431992087,
+        "def": -0.035120774319920854,
         "offRank": 24,
         "defRank": 8
       },
@@ -9384,7 +9770,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "BUF",
         "off": 0.13013944318411966,
-        "def": 0.021698480476020167,
+        "def": 0.021698480476020153,
         "offRank": 2,
         "defRank": 17
       },
@@ -9397,7 +9783,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.020933444940931415,
+        "off": 0.020933444940931398,
         "def": 0.012070428888127866,
         "offRank": 13,
         "defRank": 14
@@ -9433,13 +9819,13 @@ const NFL_OFFDEF = {
       {
         "abbr": "PIT",
         "off": -0.05578613375223559,
-        "def": -0.05101847567541282,
+        "def": -0.0510184756754128,
         "offRank": 25,
         "defRank": 5
       },
       {
         "abbr": "HOU",
-        "off": 0.007206515925324316,
+        "off": 0.007206515925324307,
         "def": -0.012612017049913148,
         "offRank": 15,
         "defRank": 11
@@ -9453,7 +9839,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "JAX",
-        "off": 0.06470873172958796,
+        "off": 0.06470873172958798,
         "def": -0.12000115982745452,
         "offRank": 8,
         "defRank": 1
@@ -9467,8 +9853,8 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DEN",
-        "off": 0.0009588148523983445,
-        "def": -0.013756225614274885,
+        "off": 0.0009588148523983487,
+        "def": -0.013756225614274888,
         "offRank": 20,
         "defRank": 9
       },
@@ -9488,7 +9874,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "LAC",
-        "off": -0.10929567220109,
+        "off": -0.10929567220109002,
         "def": 0.04544882246496545,
         "offRank": 32,
         "defRank": 24
@@ -9573,7 +9959,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.03997863411730942,
-        "def": -0.030260940473496548,
+        "def": -0.03026094047349654,
         "offRank": 24,
         "defRank": 7
       },
@@ -9610,7 +9996,7 @@ const NFL_OFFDEF = {
       {
         "abbr": "BUF",
         "off": 0.13684777302840698,
-        "def": 0.02548312833069796,
+        "def": 0.025483128330697942,
         "offRank": 2,
         "defRank": 19
       },
@@ -9623,7 +10009,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "NE",
-        "off": 0.00756029701875903,
+        "off": 0.007560297018759013,
         "def": 0.02824347850075702,
         "offRank": 15,
         "defRank": 23
@@ -9659,13 +10045,13 @@ const NFL_OFFDEF = {
       {
         "abbr": "PIT",
         "off": -0.07803943857370324,
-        "def": -0.058326495746848006,
+        "def": -0.05832649574684799,
         "offRank": 28,
         "defRank": 5
       },
       {
         "abbr": "HOU",
-        "off": 0.002320497674747909,
+        "off": 0.0023204976747479016,
         "def": -0.02794902073287087,
         "offRank": 17,
         "defRank": 8
@@ -9679,7 +10065,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "JAX",
-        "off": 0.06748042612647133,
+        "off": 0.06748042612647134,
         "def": -0.11341613418892874,
         "offRank": 8,
         "defRank": 1
@@ -9693,8 +10079,8 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "DEN",
-        "off": 0.006237480513991754,
-        "def": 0.002399257204304998,
+        "off": 0.006237480513991757,
+        "def": 0.0023992572043049945,
         "offRank": 16,
         "defRank": 13
       },
@@ -9714,7 +10100,7 @@ const NFL_OFFDEF = {
       },
       {
         "abbr": "LAC",
-        "off": -0.09940349232511615,
+        "off": -0.09940349232511617,
         "def": 0.0338809859721672,
         "offRank": 31,
         "defRank": 25
@@ -9799,7 +10185,233 @@ const NFL_OFFDEF = {
       {
         "abbr": "TB",
         "off": -0.026024022988125547,
-        "def": -0.04271565853891712,
+        "def": -0.04271565853891711,
+        "offRank": 24,
+        "defRank": 6
+      },
+      {
+        "abbr": "ARI",
+        "off": -0.07954316007643483,
+        "def": 0.09978474219431999,
+        "offRank": 29,
+        "defRank": 31
+      },
+      {
+        "abbr": "LAR",
+        "off": 0.049315613017859444,
+        "def": -0.03959165492556858,
+        "offRank": 10,
+        "defRank": 7
+      },
+      {
+        "abbr": "SF",
+        "off": 0.16253473474403596,
+        "def": -0.01977887256997799,
+        "offRank": 1,
+        "defRank": 10
+      },
+      {
+        "abbr": "SEA",
+        "off": 0.021914206688464152,
+        "def": -0.07948764447147302,
+        "offRank": 13,
+        "defRank": 3
+      }
+    ],
+    "17": [
+      {
+        "abbr": "BUF",
+        "off": 0.13684777302840698,
+        "def": 0.025483128330697942,
+        "offRank": 2,
+        "defRank": 19
+      },
+      {
+        "abbr": "MIA",
+        "off": -0.10085839766897606,
+        "def": 0.06916829361006072,
+        "offRank": 32,
+        "defRank": 28
+      },
+      {
+        "abbr": "NE",
+        "off": 0.007560297018759013,
+        "def": 0.02824347850075702,
+        "offRank": 16,
+        "defRank": 22
+      },
+      {
+        "abbr": "NYJ",
+        "off": 0.02254844589978098,
+        "def": 0.009389309167166843,
+        "offRank": 12,
+        "defRank": 14
+      },
+      {
+        "abbr": "BAL",
+        "off": 0.010420839425738983,
+        "def": 0.03478143735500115,
+        "offRank": 15,
+        "defRank": 24
+      },
+      {
+        "abbr": "CIN",
+        "off": 0.09982574399598286,
+        "def": 0.03807056692192711,
+        "offRank": 4,
+        "defRank": 25
+      },
+      {
+        "abbr": "CLE",
+        "off": -0.0226544872530261,
+        "def": -0.02291971752911777,
+        "offRank": 23,
+        "defRank": 9
+      },
+      {
+        "abbr": "PIT",
+        "off": -0.07803943857370324,
+        "def": -0.05832649574684799,
+        "offRank": 28,
+        "defRank": 5
+      },
+      {
+        "abbr": "HOU",
+        "off": 0.0023204976747479016,
+        "def": -0.02794902073287087,
+        "offRank": 18,
+        "defRank": 8
+      },
+      {
+        "abbr": "IND",
+        "off": -0.0747879561358541,
+        "def": 0.02629505819062269,
+        "offRank": 27,
+        "defRank": 20
+      },
+      {
+        "abbr": "JAX",
+        "off": 0.06748042612647134,
+        "def": -0.11341613418892874,
+        "offRank": 8,
+        "defRank": 1
+      },
+      {
+        "abbr": "TEN",
+        "off": -0.006886043941598153,
+        "def": 0.0967733919602668,
+        "offRank": 21,
+        "defRank": 30
+      },
+      {
+        "abbr": "DEN",
+        "off": 0.006237480513991757,
+        "def": 0.0023992572043049945,
+        "offRank": 17,
+        "defRank": 13
+      },
+      {
+        "abbr": "KC",
+        "off": 0.07525282099541511,
+        "def": -0.0814243508562867,
+        "offRank": 7,
+        "defRank": 2
+      },
+      {
+        "abbr": "LV",
+        "off": 0.00010373188932188135,
+        "def": 0.0954700333739507,
+        "offRank": 19,
+        "defRank": 29
+      },
+      {
+        "abbr": "LAC",
+        "off": -0.09940349232511617,
+        "def": 0.0338809859721672,
+        "offRank": 31,
+        "defRank": 23
+      },
+      {
+        "abbr": "DAL",
+        "off": 0.11486978124773581,
+        "def": 0.12690529658217897,
+        "offRank": 3,
+        "defRank": 32
+      },
+      {
+        "abbr": "NYG",
+        "off": -0.008948153488144539,
+        "def": 0.01047494881733391,
+        "offRank": 22,
+        "defRank": 15
+      },
+      {
+        "abbr": "PHI",
+        "off": -0.09929689979313153,
+        "def": 0.06846890020582456,
+        "offRank": 30,
+        "defRank": 27
+      },
+      {
+        "abbr": "WSH",
+        "off": 0.01175464041671365,
+        "def": 0.026612833837193678,
+        "offRank": 14,
+        "defRank": 21
+      },
+      {
+        "abbr": "CHI",
+        "off": 0.04547463835950223,
+        "def": -0.01271248633725653,
+        "offRank": 11,
+        "defRank": 11
+      },
+      {
+        "abbr": "DET",
+        "off": 0.09753813082609365,
+        "def": 0.021588537497830126,
+        "offRank": 5,
+        "defRank": 16
+      },
+      {
+        "abbr": "GB",
+        "off": 0.049430336910417254,
+        "def": -0.01111478310182272,
+        "offRank": 9,
+        "defRank": 12
+      },
+      {
+        "abbr": "MIN",
+        "off": -0.06056375312928942,
+        "def": -0.06567450835613128,
+        "offRank": 25,
+        "defRank": 4
+      },
+      {
+        "abbr": "ATL",
+        "off": -0.07334199776841481,
+        "def": 0.045312345481413,
+        "offRank": 26,
+        "defRank": 26
+      },
+      {
+        "abbr": "CAR",
+        "off": 0.07528024369474641,
+        "def": 0.023863795504756688,
+        "offRank": 6,
+        "defRank": 17
+      },
+      {
+        "abbr": "NO",
+        "off": -0.005751325710536932,
+        "def": 0.025362353093176523,
+        "offRank": 20,
+        "defRank": 18
+      },
+      {
+        "abbr": "TB",
+        "off": -0.026024022988125547,
+        "def": -0.04271565853891711,
         "offRank": 24,
         "defRank": 6
       },
