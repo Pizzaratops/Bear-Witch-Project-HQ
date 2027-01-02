@@ -20,7 +20,7 @@
 
 const NFL_PROFILE_COMP = {
   "meta": {
-    "builtAt": "2027-01-02T15:11:14.627Z",
+    "builtAt": "2027-01-02T15:56:11.848Z",
     "matchFeatures": {
       "QB": [
         "avgPpaPass",
